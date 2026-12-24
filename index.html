@@ -1,0 +1,2811 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kartu Natal 2026 — Damai &amp; Sukacita</title>
+  <meta name="description" content="Kartu Natal pribadi berisi ucapan hangat dan Kartu Harapan rohani yang dapat disimpan sebagai JPG.">
+  <meta name="theme-color" content="#0F261F">
+
+  <!-- Open Graph / Pratinjau WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selamat Natal 2026 — Sebuah Kartu Khusus Untukmu">
+  <meta property="og:description" content="Ketuk untuk membuka sampul kartu, membaca ucapan Natal, dan mencabut satu Kartu Harapan.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="756">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Selamat Natal 2026 — Sebuah Kartu Khusus Untukmu">
+  <meta name="twitter:description" content="Ketuk untuk membuka sampul kartu, membaca ucapan Natal, dan mencabut satu Kartu Harapan.">
+  <meta name="twitter:image" content="og-image.jpg">
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F261F'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23C9A96A' stroke-opacity='0.6' stroke-width='1.5'/%3E%3Cpath d='M32 10 L35.5 28.5 L54 32 L35.5 35.5 L32 54 L28.5 35.5 L10 32 L28.5 28.5 Z' fill='%23C9A96A'/%3E%3C/svg%3E">
+
+  <!-- Huruf Elegan: Cinzel, Cormorant Garamond & Nunito Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --pine: #0F261F;
+      --pine-deep: #081511;
+      --ivory: #F6EFE0;
+      --parchment: #EDE0C2;
+      --parchment-deep: #DEC79A;
+      --ivory-card: #FAF5E8;
+      --gold: #C9A96A;
+      --gold-light: #EAD39F;
+      --gold-dark: #8F6F37;
+      --gold-hairline: rgba(201, 169, 106, 0.34);
+      --berry: #7D2E33;
+      --berry-light: #993C42;
+      --berry-deep: #581D21;
+      --ink: #1D2B25;
+      --ink-muted: #505E57;
+      --royal: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
+      --card-max: 390px;
+      --shadow-deep: 0 28px 60px -18px rgba(0, 0, 0, 0.68), 0 8px 20px -8px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      height: 100%;
+      background-color: var(--pine-deep);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: var(--sans);
+      color: var(--ivory);
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 24%, rgba(201, 169, 106, 0.11) 0%, rgba(15, 38, 31, 0) 65%),
+        radial-gradient(circle at 50% 50%, var(--pine) 0%, var(--pine-deep) 100%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    #snow-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.85;
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: max(18px, env(safe-area-inset-top)) 16px max(26px, env(safe-area-inset-bottom));
+    }
+
+    .app-shell.generator-active {
+      justify-content: flex-start;
+      padding-top: max(28px, env(safe-area-inset-top));
+      padding-bottom: max(44px, env(safe-area-inset-bottom));
+    }
+
+    /* =====================================================================
+       TOMBOL UMUM
+       ===================================================================== */
+    button, a.btn {
+      font-family: var(--sans);
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      text-decoration: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: transform 0.22s var(--ease-out), background-color 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
+    .btn:disabled { opacity: 0.55; cursor: default; transform: none; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #DEC185 0%, var(--gold) 55%, #B18C4A 100%);
+      color: var(--pine-deep);
+      box-shadow: 0 10px 24px -10px rgba(201, 169, 106, 0.55), inset 0 1px 0 rgba(255, 250, 235, 0.55);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 14px 28px -10px rgba(201, 169, 106, 0.68);
+      transform: translateY(-1px);
+    }
+
+    .btn-berry {
+      background: linear-gradient(145deg, var(--berry-light) 0%, var(--berry) 58%, var(--berry-deep) 100%);
+      color: var(--ivory);
+      border: 1px solid rgba(201, 169, 106, 0.44);
+      box-shadow: 0 12px 26px -10px rgba(125, 46, 51, 0.7);
+    }
+
+    .btn-outline {
+      background: rgba(15, 38, 31, 0.5);
+      color: var(--gold-light);
+      border: 1px solid var(--gold-hairline);
+    }
+
+    .btn-outline:hover {
+      background: rgba(201, 169, 106, 0.12);
+      border-color: rgba(201, 169, 106, 0.65);
+    }
+
+    .btn-ghost {
+      min-height: 44px;
+      width: auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: rgba(246, 239, 224, 0.74);
+    }
+
+    .btn-ghost:hover { color: var(--gold-light); background: rgba(201, 169, 106, 0.08); }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       HALAMAN PRIBADI (jika dibuka tanpa link undangan)
+       ===================================================================== */
+    #private-view {
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+      padding: 36px 26px;
+      border-radius: 18px;
+      background: linear-gradient(155deg, rgba(22, 53, 43, 0.92) 0%, rgba(10, 26, 21, 0.96) 100%);
+      border: 1px solid rgba(201, 169, 106, 0.42);
+      box-shadow: var(--shadow-deep);
+      position: relative;
+    }
+
+    #private-view::before {
+      content: '';
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(201, 169, 106, 0.2);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .private-star { width: 36px; height: 36px; color: var(--gold-light); margin-bottom: 12px; }
+    .private-title { font-family: var(--royal); font-size: 1.55rem; font-weight: 600; letter-spacing: 0.08em; color: var(--gold-light); margin: 0 0 10px; }
+    .private-text { font-family: var(--serif); font-size: 1.12rem; line-height: 1.55; color: rgba(246, 239, 224, 0.8); margin: 0; }
+
+    /* =====================================================================
+       ALUR PENERIMA (4 LANGKAH: Sampul -> Pesan -> 12 Kartu -> Balas WA)
+       ===================================================================== */
+    #recipient-view {
+      width: 100%;
+      max-width: var(--card-max);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .progress-bar-wrap {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      min-height: 36px;
+      padding: 0 2px;
+    }
+
+    .nav-back-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-hairline);
+      color: var(--gold-light);
+      background: rgba(15, 38, 31, 0.48);
+    }
+
+    .nav-back-btn.is-hidden { opacity: 0; pointer-events: none; }
+    .step-dots { display: flex; align-items: center; gap: 7px; }
+    .step-dot { width: 6px; height: 6px; border-radius: 99px; background: rgba(201, 169, 106, 0.26); transition: width 0.35s var(--ease-out), background-color 0.35s ease; }
+    .step-dot.is-done { background: rgba(201, 169, 106, 0.62); }
+    .step-dot.is-active { width: 22px; background: var(--gold); }
+    .nav-spacer { width: 36px; height: 36px; }
+
+    .screen {
+      width: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      opacity: 0;
+      transform: translateY(14px);
+    }
+
+    .screen.is-active {
+      display: flex;
+      animation: screenFadeIn 0.56s var(--ease-out) forwards;
+    }
+
+    @keyframes screenFadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .eyebrow {
+      font-size: 0.69rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-align: center;
+      margin: 0 0 6px;
+    }
+
+    .screen-title {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 500;
+      line-height: 1.14;
+      color: var(--ivory);
+      text-align: center;
+      margin: 0 0 8px;
+    }
+
+    .screen-subtitle {
+      font-size: 0.89rem;
+      line-height: 1.54;
+      color: rgba(246, 239, 224, 0.74);
+      text-align: center;
+      margin: 0 0 18px;
+      max-width: 340px;
+    }
+
+    /* =====================================================================
+       LAYAR 1: SAMPUL 3D (Diklik dulu untuk membuka, lalu klik "Selamat Natal")
+       ===================================================================== */
+    .cover-stage {
+      width: 100%;
+      perspective: 1400px;
+      -webkit-perspective: 1400px;
+      margin: 6px 0 22px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-3d-tilt {
+      width: 100%;
+      max-width: 328px;
+      aspect-ratio: 10 / 15.2;
+      position: relative;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+      will-change: transform;
+      cursor: pointer;
+    }
+
+    .card-3d-book {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+      border-radius: 14px;
+      box-shadow: var(--shadow-deep);
+    }
+
+    /* Halaman dalam "Selamat Natal" yang menunggu diklik pengguna */
+    .card-inside-page {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      background:
+        linear-gradient(90deg, rgba(15, 38, 31, 0.14) 0%, rgba(15, 38, 31, 0.03) 7%, rgba(255, 255, 255, 0) 20%),
+        linear-gradient(160deg, var(--ivory-card) 0%, var(--ivory) 55%, var(--parchment) 100%);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid rgba(201, 169, 106, 0.5);
+      cursor: pointer;
+    }
+
+    .card-inside-frame {
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(201, 169, 106, 0.48);
+      border-radius: 8px;
+      padding: 24px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .card-inside-frame::before {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(201, 169, 106, 0.24);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .inside-peek-star { width: 30px; height: 30px; color: var(--gold-dark); margin-bottom: 12px; }
+    .inside-peek-eyebrow { font-size: 0.68rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 10px; font-weight: 700; }
+
+    .inside-peek-title {
+      font-family: var(--royal);
+      font-size: 1.92rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--pine);
+      line-height: 1.18;
+      margin: 0 0 14px;
+    }
+
+    .inside-peek-verse {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.08rem;
+      line-height: 1.54;
+      color: var(--ink-muted);
+      max-width: 246px;
+      margin: 0 0 8px;
+    }
+
+    .inside-peek-ref {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--berry);
+    }
+
+    .inside-click-pill {
+      margin-top: 22px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(143, 111, 55, 0.4);
+      background: rgba(201, 169, 106, 0.14);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--pine);
+      opacity: 0;
+      transition: opacity 0.45s 0.5s ease;
+    }
+
+    .card-3d-book.is-open .inside-click-pill { opacity: 1; }
+
+    .card-front-flap {
+      position: absolute;
+      inset: 0;
+      transform-origin: left center;
+      -webkit-transform-origin: left center;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+      transition: transform 1.12s var(--ease-out);
+      z-index: 3;
+      border-radius: 14px;
+    }
+
+    .card-3d-book.is-open .card-front-flap {
+      transform: rotateY(-168deg);
+      pointer-events: none;
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+    }
+
+    .card-front-face {
+      background:
+        radial-gradient(ellipse 90% 60% at 50% 18%, rgba(201, 169, 106, 0.14) 0%, rgba(15, 38, 31, 0) 68%),
+        linear-gradient(155deg, #16372D 0%, var(--pine) 52%, #0B1D17 100%);
+      border: 1px solid rgba(201, 169, 106, 0.44);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: inset 0 1px 0 rgba(228, 202, 148, 0.25), inset 3px 0 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .card-foil-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: 14px;
+      background: radial-gradient(circle 220px at var(--sheen-x, 50%) var(--sheen-y, 35%), rgba(235, 212, 158, 0.22) 0%, rgba(201, 169, 106, 0.05) 45%, rgba(0, 0, 0, 0) 72%);
+      opacity: 0.72;
+      mix-blend-mode: screen;
+      z-index: 2;
+    }
+
+    .cover-inner-border {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      border: 1px solid rgba(201, 169, 106, 0.56);
+      border-radius: 8px;
+      padding: 26px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .cover-inner-border::before {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(201, 169, 106, 0.24);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .corner-flourish { position: absolute; width: 22px; height: 22px; border-color: var(--gold); opacity: 0.65; pointer-events: none; }
+    .corner-tl { top: 10px; left: 10px; border-top: 1px solid; border-left: 1px solid; }
+    .corner-tr { top: 10px; right: 10px; border-top: 1px solid; border-right: 1px solid; }
+    .corner-bl { bottom: 10px; left: 10px; border-bottom: 1px solid; border-left: 1px solid; }
+    .corner-br { bottom: 10px; right: 10px; border-bottom: 1px solid; border-right: 1px solid; }
+
+    .cover-sprig { position: absolute; width: 82px; height: 82px; opacity: 0.34; pointer-events: none; color: var(--gold); }
+    .cover-sprig-tl { top: -2px; left: -2px; }
+    .cover-sprig-br { bottom: -2px; right: -2px; transform: rotate(180deg); }
+
+    .cover-top-group { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 4px; }
+    .cover-star-emblem { width: 34px; height: 34px; color: var(--gold-light); filter: drop-shadow(0 0 10px rgba(201, 169, 106, 0.35)); }
+    .cover-date-tag { font-size: 0.64rem; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); }
+
+    .cover-center-group { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; padding: 6px 2px; }
+    .cover-salutation { font-family: var(--serif); font-style: italic; font-size: 1.08rem; color: rgba(246, 239, 224, 0.8); margin: 0; }
+
+    .cover-recipient {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 7.2vw, 2.38rem);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0;
+      background: linear-gradient(135deg, #F6E6BD 0%, #C9A96A 48%, #EAD29A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      text-wrap: balance;
+      max-width: 100%;
+    }
+
+    .cover-divider { display: flex; align-items: center; gap: 10px; width: 112px; margin: 8px 0 4px; color: var(--gold); opacity: 0.72; }
+    .cover-divider::before, .cover-divider::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    .cover-from-label { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(246, 239, 224, 0.64); margin: 2px 0 0; }
+    .cover-from-label strong { color: var(--ivory); font-weight: 600; letter-spacing: 0.08em; }
+
+    .wax-seal-btn {
+      position: relative;
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      margin: 6px auto 0;
+      background: radial-gradient(circle at 32% 28%, #A8464D 0%, var(--berry) 56%, var(--berry-deep) 100%);
+      box-shadow: 0 9px 20px rgba(0, 0, 0, 0.45), inset 0 2px 4px rgba(255, 220, 210, 0.28), inset 0 -3px 8px rgba(45, 10, 12, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(201, 169, 106, 0.35);
+    }
+
+    .wax-seal-btn::before { content: ''; position: absolute; inset: 6px; border-radius: 50%; border: 1px solid rgba(201, 169, 106, 0.48); }
+    .wax-seal-btn svg { width: 24px; height: 24px; color: var(--gold-light); }
+    .cover-tap-hint { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(201, 169, 106, 0.8); margin-top: 8px; }
+
+    .card-front-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(270deg, rgba(15, 38, 31, 0.12) 0%, rgba(15, 38, 31, 0) 18%), linear-gradient(155deg, #F0E6D0 0%, #E7D9BE 100%);
+      border: 1px solid rgba(201, 169, 106, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+
+    .card-front-back-inner {
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(201, 169, 106, 0.32);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cover-actions { width: 100%; max-width: 344px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .cover-caption { font-size: 0.78rem; color: rgba(246, 239, 224, 0.56); text-align: center; margin: 0; }
+
+    /* =====================================================================
+       LAYAR 2: ISI KARTU (PADAT, TEOLOGIS & KUTIPAN BAPA GEREJA)
+       ===================================================================== */
+    .letter-card {
+      width: 100%;
+      background:
+        linear-gradient(90deg, rgba(15, 38, 31, 0.08) 0%, rgba(15, 38, 31, 0) 8%),
+        linear-gradient(165deg, var(--ivory-card) 0%, var(--ivory) 58%, var(--parchment) 100%);
+      color: var(--ink);
+      border-radius: 16px;
+      padding: 13px;
+      box-shadow: var(--shadow-deep);
+      border: 1px solid rgba(201, 169, 106, 0.54);
+      margin-bottom: 18px;
+    }
+
+    .letter-inner {
+      border: 1px solid rgba(201, 169, 106, 0.52);
+      border-radius: 10px;
+      padding: 24px 20px 22px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .letter-inner::before {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(201, 169, 106, 0.22);
+      border-radius: 7px;
+      pointer-events: none;
+    }
+
+    .letter-crest { width: 26px; height: 26px; color: var(--berry); margin-bottom: 8px; opacity: 0.92; }
+    .letter-theme-pill { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 6px; }
+    .letter-title { font-family: var(--royal); font-size: 1.46rem; font-weight: 600; letter-spacing: 0.04em; line-height: 1.2; color: var(--pine); margin: 0 0 12px; }
+
+    .letter-quote-block {
+      width: 100%;
+      padding: 12px 10px;
+      margin: 2px 0 14px;
+      border-top: 1px solid rgba(201, 169, 106, 0.42);
+      border-bottom: 1px solid rgba(201, 169, 106, 0.42);
+      background: rgba(201, 169, 106, 0.08);
+    }
+
+    .letter-quote-text { font-family: var(--serif); font-style: italic; font-size: 1.12rem; line-height: 1.48; color: var(--berry); margin: 0 0 5px; }
+    .letter-quote-author { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-dark); }
+    .letter-greeting { font-family: var(--serif); font-style: italic; font-size: 1.14rem; font-weight: 600; color: var(--pine); margin: 0 0 8px; word-break: break-word; }
+    .letter-body { font-family: var(--serif); font-size: 1.12rem; line-height: 1.56; color: var(--ink); margin: 0 0 14px; }
+    .letter-body p { margin: 0 0 10px; }
+    .letter-body p:last-child { margin-bottom: 0; }
+    .letter-signoff { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--ink-muted); margin: 0 0 2px; }
+    .letter-sender { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--pine); margin: 0; word-break: break-word; }
+
+    /* =====================================================================
+       LAYAR 3: 12 KARTU HARAPAN (Gaya Bingkai Emas Kuno sesuai Gambar Referensi)
+       ===================================================================== */
+    .royal-deck-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 9px;
+      margin: 2px 0 12px;
+    }
+
+    .royal-mini-card {
+      position: relative;
+      aspect-ratio: 2.32 / 3.55;
+      width: 100%;
+      min-height: 88px;
+      padding: 0;
+      border-radius: 7px;
+      opacity: 0;
+      transform: translateY(20px) scale(0.86);
+      transition: transform 0.28s var(--ease-spring), opacity 0.3s ease, filter 0.28s ease;
+    }
+
+    .royal-deck-grid.is-dealt .royal-mini-card {
+      animation: royalCardDeal 0.56s var(--ease-spring) forwards;
+      animation-delay: var(--deal-delay, 0ms);
+    }
+
+    @keyframes royalCardDeal {
+      from { opacity: 0; transform: translateY(22px) scale(0.82); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .royal-deck-grid.is-settled .royal-mini-card { animation: none; opacity: 1; transform: translateY(0) scale(1); }
+    .royal-deck-grid.is-settled .royal-mini-card:hover { transform: translateY(-5px) scale(1.045); z-index: 4; filter: drop-shadow(0 8px 16px rgba(201, 169, 106, 0.36)); }
+    .royal-deck-grid.is-fading .royal-mini-card { opacity: 0 !important; transform: scale(0.84) translateY(14px) !important; pointer-events: none; }
+    .royal-mini-card.is-picked { opacity: 1 !important; transform: scale(1.1) translateY(-6px) !important; z-index: 6; filter: drop-shadow(0 0 18px rgba(234, 211, 159, 0.65)); }
+
+    /* Punggung kartu */
+    .royal-back-art {
+      width: 100%;
+      height: 100%;
+      border-radius: 7px;
+      padding: 4px;
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 42%, rgba(234, 211, 159, 0.16) 0%, transparent 72%),
+        linear-gradient(160deg, #1B3B31 0%, #0D201A 60%, #07120E 100%);
+      border: 1.5px solid #DEC68E;
+      box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.72), inset 0 0 0 1px #0D1814;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .royal-back-frame {
+      flex: 1;
+      border: 1px solid rgba(222, 198, 142, 0.62);
+      border-radius: 3px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 3px 6px;
+      position: relative;
+    }
+
+    .royal-back-tab {
+      font-family: var(--royal);
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #F4E6C5;
+      background: #1A1A18;
+      border: 1px solid rgba(222, 198, 142, 0.55);
+      padding: 1px 6px;
+      border-radius: 2px;
+    }
+
+    .royal-back-star { width: 22px; height: 22px; color: #EAD39F; filter: drop-shadow(0 0 6px rgba(201, 169, 106, 0.45)); }
+    .royal-back-sun { width: 16px; height: 8px; color: #DEC68E; opacity: 0.75; }
+
+    .hope-reassurance {
+      font-size: 0.74rem;
+      color: rgba(246, 239, 224, 0.56);
+      text-align: center;
+      margin: 4px 0 12px;
+      font-style: italic;
+    }
+
+    /* Reveal Kartu Bergaya Gambar Referensi (Bingkai Emas Antik + Plakat Romawi + Sunburst + Judul Besar + Ayat Kecil) */
+    .reveal-stage {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      perspective: 1500px;
+      -webkit-perspective: 1500px;
+      position: relative;
+      margin: 2px 0 18px;
+    }
+
+    .reveal-aura {
+      position: absolute;
+      width: 340px;
+      height: 360px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.65);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(234, 211, 159, 0.34) 0%, rgba(201, 169, 106, 0.08) 50%, transparent 74%);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.85s ease, transform 1s var(--ease-out);
+      z-index: 0;
+    }
+
+    .reveal-stage.is-flipped .reveal-aura { opacity: 1; transform: translate(-50%, -50%) scale(1.16); }
+
+    .flip-card-wrap {
+      position: relative;
+      z-index: 2;
+      width: min(312px, 86vw);
+      aspect-ratio: 10 / 17.2;
+      min-height: 516px;
+      display: grid;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+      transition: transform 0.96s var(--ease-out);
+      animation: revealZoomIn 0.48s var(--ease-out) forwards;
+    }
+
+    @keyframes revealZoomIn {
+      from { opacity: 0.45; transform: scale(0.68) rotateY(0deg); }
+      to { opacity: 1; transform: scale(1) rotateY(0deg); }
+    }
+
+    .reveal-stage.is-flipped .flip-card-wrap { animation: none; transform: rotateY(180deg); }
+
+    .flip-face {
+      grid-area: 1 / 1;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+      box-shadow: var(--shadow-deep);
+    }
+
+    .flip-face-back .royal-back-art { border-radius: 10px; padding: 12px; border-width: 2px; }
+    .flip-face-back .royal-back-frame { padding: 24px 16px; border-radius: 4px; }
+    .flip-face-back .royal-back-tab { font-size: 0.95rem; padding: 4px 16px; }
+    .flip-face-back .royal-back-star { width: 64px; height: 64px; }
+    .flip-face-back .royal-back-sun { width: 42px; height: 22px; }
+
+    /* Wajah kartu persis spirit bingkai gambar referensi */
+    .flip-face-front {
+      transform: rotateY(180deg);
+      background: #EFE1B8;
+      padding: 8px;
+      border-radius: 10px;
+      border: 2px solid #C9AD70;
+      box-shadow: var(--shadow-deep), inset 0 0 0 1px #7C6333;
+      display: flex;
+      position: relative;
+    }
+
+    .gold-sweep-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 8;
+      background: linear-gradient(112deg, transparent 0%, transparent 30%, rgba(255, 245, 212, 0.7) 50%, rgba(201, 169, 106, 0.16) 59%, transparent 70%);
+      transform: translateX(-130%);
+      opacity: 0;
+    }
+
+    .reveal-stage.is-flipped .gold-sweep-overlay { animation: goldLightSweep 1.3s 0.42s var(--ease-out) forwards; }
+
+    @keyframes goldLightSweep {
+      0% { opacity: 0; transform: translateX(-130%); }
+      22% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(130%); }
+    }
+
+    .arcana-outer {
+      flex: 1;
+      position: relative;
+      border: 3px solid #1C1A16;
+      background: var(--art-bg, radial-gradient(circle at 50% 42%, #2B5246 0%, #0F261F 62%, #07120E 100%));
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Bingkai garis emas dalam + ornamen sudut sulur */
+    .arcana-gold-line {
+      position: absolute;
+      inset: 5px;
+      border: 1.5px solid #EBD8A7;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .arcana-flourish {
+      position: absolute;
+      width: 58px;
+      height: 58px;
+      color: #F4E6C1;
+      z-index: 5;
+      pointer-events: none;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.65));
+    }
+    .af-tl { top: 2px; left: 2px; }
+    .af-tr { top: 2px; right: 2px; transform: scaleX(-1); }
+
+    /* Plakat nomor Romawi di atas tengah */
+    .arcana-roman-plate {
+      position: relative;
+      z-index: 6;
+      align-self: center;
+      background: linear-gradient(180deg, #F8ECCB 0%, #E7D09B 100%);
+      color: #1F1B14;
+      font-family: var(--royal);
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      padding: 4px 20px 3px;
+      border-bottom: 2px solid #1C1A16;
+      border-left: 2px solid #1C1A16;
+      border-right: 2px solid #1C1A16;
+      border-radius: 0 0 8px 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Area ilustrasi penuh di tengah */
+    .arcana-art-center {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .arcana-artwork-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      pointer-events: none;
+    }
+
+    /* Pita bawah: sunburst sudut + judul serif besar + ayat kecil */
+    .arcana-bottom-band {
+      position: relative;
+      z-index: 6;
+      background: linear-gradient(180deg, rgba(248, 236, 203, 0.98) 0%, #EAD5A5 100%);
+      border-top: 2px solid #1C1A16;
+      padding: 8px 12px 9px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .arcana-sun-corner {
+      position: absolute;
+      top: -19px;
+      width: 38px;
+      height: 20px;
+      color: #F6E8C2;
+      pointer-events: none;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7));
+    }
+    .asc-left { left: 8px; }
+    .asc-right { right: 8px; transform: scaleX(-1); }
+
+    .arcana-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+    }
+
+    .arcana-title-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #7D2E33;
+      flex-shrink: 0;
+    }
+
+    .arcana-title {
+      font-family: var(--royal);
+      font-size: 1.24rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #1C1914;
+      margin: 0;
+      line-height: 1.1;
+    }
+
+    .arcana-verse-mini {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 0.72rem;
+      line-height: 1.28;
+      color: #3B3428;
+      margin: 1px 0 0;
+      max-width: 246px;
+    }
+
+    .arcana-ref-mini {
+      font-family: var(--sans);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #7D2E33;
+      margin-top: 1px;
+    }
+
+    /* Panel Arti Kartu */
+    .meaning-panel {
+      width: 100%;
+      background: linear-gradient(165deg, var(--ivory-card) 0%, var(--ivory) 62%, var(--parchment) 100%);
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 11px;
+      border: 1.5px solid var(--gold);
+      box-shadow: var(--shadow-deep);
+      margin: 2px 0 16px;
+      animation: gentlePop 0.45s var(--ease-out);
+    }
+
+    @keyframes gentlePop {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .meaning-panel-inner {
+      border: 1px solid rgba(143, 111, 55, 0.46);
+      border-radius: 9px;
+      padding: 18px 16px 16px;
+      text-align: center;
+    }
+
+    .meaning-kicker { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--berry); margin-bottom: 5px; }
+    .meaning-title { font-family: var(--royal); font-size: 1.38rem; font-weight: 700; letter-spacing: 0.08em; color: var(--pine); margin: 0 0 8px; }
+    .meaning-text { font-family: var(--serif); font-size: 1.12rem; line-height: 1.54; color: var(--ink); margin: 0 0 12px; }
+    .meaning-verse-quote { font-family: var(--serif); font-style: italic; font-size: 0.96rem; line-height: 1.44; color: var(--ink-muted); margin: 0 0 6px; padding-top: 10px; border-top: 1px solid rgba(201, 169, 106, 0.38); }
+    .meaning-ref-badge { display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(143, 111, 55, 0.45); background: rgba(201, 169, 106, 0.14); font-family: var(--royal); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; color: var(--pine); }
+
+    .gift-actions { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 9px; }
+
+    /* =====================================================================
+       LAYAR 4: PENUTUP & BALAS VIA WA
+       ===================================================================== */
+    .reply-card {
+      width: 100%;
+      background: linear-gradient(165deg, var(--ivory-card) 0%, var(--ivory) 65%, var(--parchment) 100%);
+      color: var(--ink);
+      border-radius: 16px;
+      padding: 20px 18px 18px;
+      border: 1px solid rgba(201, 169, 106, 0.58);
+      box-shadow: var(--shadow-deep);
+      margin-bottom: 16px;
+    }
+
+    .reply-summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid rgba(201, 169, 106, 0.36); }
+    .summary-cell { background: rgba(201, 169, 106, 0.12); border-radius: 10px; padding: 10px; text-align: center; }
+    .summary-label { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold-dark); display: block; margin-bottom: 2px; }
+    .summary-value { font-family: var(--serif); font-size: 1.18rem; font-weight: 600; color: var(--pine); word-break: break-word; }
+    .reply-field-label { display: block; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.06em; color: var(--pine); margin-bottom: 7px; }
+    .reply-textarea { width: 100%; min-height: 138px; padding: 12px 13px; border-radius: 11px; border: 1px solid rgba(15, 38, 31, 0.22); background: rgba(255, 255, 255, 0.78); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.5; resize: vertical; }
+    .reply-textarea:focus { outline: none; border-color: var(--gold-dark); box-shadow: 0 0 0 3px rgba(201, 169, 106, 0.22); }
+    .reply-actions { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+
+    /* =====================================================================
+       MODE PEMILIK: GERBANG KODE & GENERATOR
+       ===================================================================== */
+    #owner-gate-view {
+      width: 100%;
+      max-width: 360px;
+      background: linear-gradient(160deg, rgba(22, 53, 43, 0.94) 0%, rgba(10, 26, 21, 0.97) 100%);
+      border: 1px solid var(--gold-hairline);
+      border-radius: 18px;
+      padding: 28px 22px;
+      box-shadow: var(--shadow-deep);
+      text-align: center;
+    }
+
+    #generator-view { width: 100%; max-width: 480px; display: flex; flex-direction: column; align-items: center; }
+    .gen-header { text-align: center; margin-bottom: 22px; }
+    .gen-star { width: 30px; height: 30px; color: var(--gold-light); margin-bottom: 8px; }
+    .gen-title { font-family: var(--serif); font-size: 2.2rem; font-weight: 500; color: var(--ivory); line-height: 1.12; margin: 0 0 8px; }
+    .gen-subtitle { font-size: 0.89rem; line-height: 1.55; color: rgba(246, 239, 224, 0.72); margin: 0; max-width: 390px; }
+
+    .gen-panel { width: 100%; background: linear-gradient(160deg, rgba(22, 53, 43, 0.92) 0%, rgba(12, 31, 25, 0.96) 100%); border: 1px solid var(--gold-hairline); border-radius: 18px; padding: 22px 20px; box-shadow: var(--shadow-deep); margin-bottom: 20px; }
+    .form-group { margin-bottom: 18px; }
+    .form-label-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+    .form-label { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-light); }
+    .form-mini-action { font-size: 0.76rem; color: var(--gold); text-decoration: underline; text-underline-offset: 3px; padding: 2px 4px; }
+    .form-input, .form-textarea { width: 100%; padding: 13px 14px; border-radius: 11px; border: 1px solid rgba(201, 169, 106, 0.34); background: var(--ivory-card); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.48; }
+    .form-input:focus, .form-textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201, 169, 106, 0.24); }
+    .form-textarea { min-height: 128px; resize: vertical; }
+    .form-hint { font-size: 0.78rem; color: rgba(246, 239, 224, 0.6); margin: 6px 0 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .count-badge { color: var(--gold-light); font-weight: 600; white-space: nowrap; }
+
+    .theme-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .theme-option { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; min-height: 70px; padding: 10px 8px; border-radius: 12px; border: 1px solid rgba(201, 169, 106, 0.28); background: rgba(15, 38, 31, 0.56); cursor: pointer; }
+    .theme-option input { position: absolute; opacity: 0; pointer-events: none; }
+    .theme-option-name { font-family: var(--serif); font-size: 1.18rem; font-weight: 600; color: var(--ivory); }
+    .theme-option-desc { font-size: 0.68rem; color: rgba(246, 239, 224, 0.56); margin-top: 3px; }
+    .theme-option.is-selected { background: rgba(201, 169, 106, 0.16); border-color: var(--gold); box-shadow: inset 0 0 0 1px rgba(201, 169, 106, 0.35); }
+    .theme-option.is-selected .theme-option-name { color: var(--gold-light); }
+
+    .wa-template-details { margin-bottom: 18px; border: 1px solid rgba(201, 169, 106, 0.24); border-radius: 11px; background: rgba(9, 24, 19, 0.45); overflow: hidden; }
+    .wa-template-details summary { list-style: none; cursor: pointer; padding: 12px 14px; font-size: 0.82rem; font-weight: 600; color: var(--gold-light); display: flex; justify-content: space-between; }
+    .wa-template-details summary::-webkit-details-marker { display: none; }
+    .wa-template-details summary::after { content: '+'; font-size: 1.1rem; color: var(--gold); }
+    .wa-template-details[open] summary::after { content: '−'; }
+    .wa-template-body { padding: 0 14px 14px; }
+
+    .gen-error { font-size: 0.82rem; color: #F2B5B8; background: rgba(125, 46, 51, 0.35); border: 1px solid rgba(242, 181, 184, 0.35); border-radius: 9px; padding: 9px 12px; margin: 0 0 14px; }
+    .local-tip { width: 100%; font-size: 0.78rem; line-height: 1.48; color: var(--gold-light); background: rgba(201, 169, 106, 0.1); border: 1px solid rgba(201, 169, 106, 0.32); border-radius: 11px; padding: 10px 13px; margin-bottom: 14px; }
+
+    #generated-results { width: 100%; }
+    .results-summary { background: rgba(15, 38, 31, 0.78); border: 1px solid var(--gold-hairline); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+    .results-summary-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 9px; }
+    .results-count { font-family: var(--serif); font-size: 1.28rem; font-weight: 600; color: var(--ivory); }
+    .results-sent-pill { font-size: 0.74rem; font-weight: 700; color: var(--gold-light); background: rgba(201, 169, 106, 0.16); border: 1px solid rgba(201, 169, 106, 0.35); padding: 4px 10px; border-radius: 999px; }
+    .results-progress-track { width: 100%; height: 5px; border-radius: 99px; background: rgba(246, 239, 224, 0.12); overflow: hidden; margin-bottom: 12px; }
+    .results-progress-fill { height: 100%; width: 0%; border-radius: 99px; background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%); transition: width 0.35s var(--ease-out); }
+    .results-bulk-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip-btn { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(201, 169, 106, 0.32); background: rgba(201, 169, 106, 0.08); color: var(--gold-light); font-size: 0.76rem; font-weight: 600; }
+
+    .recipient-list { display: flex; flex-direction: column; gap: 10px; }
+    .recipient-item { background: linear-gradient(160deg, rgba(22, 53, 43, 0.88) 0%, rgba(11, 29, 23, 0.94) 100%); border: 1px solid rgba(201, 169, 106, 0.28); border-radius: 14px; padding: 14px; }
+    .recipient-item.is-sent { border-color: rgba(201, 169, 106, 0.62); }
+    .recipient-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .recipient-name-wrap { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .recipient-num { font-size: 0.72rem; font-weight: 700; color: var(--gold); flex-shrink: 0; }
+    .recipient-name { font-family: var(--serif); font-size: 1.32rem; font-weight: 600; color: var(--ivory); line-height: 1.18; word-break: break-word; }
+    .sent-badge { flex-shrink: 0; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: rgba(201, 169, 106, 0.2); color: var(--gold-light); border: 1px solid rgba(201, 169, 106, 0.45); display: inline-flex; align-items: center; gap: 4px; }
+    .recipient-url { font-size: 0.72rem; color: rgba(246, 239, 224, 0.48); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 11px; }
+    .recipient-actions { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; }
+    .item-btn-wa { min-height: 48px; padding: 10px 14px; border-radius: 999px; background: linear-gradient(135deg, #D9BB80 0%, var(--gold) 60%, #B4904F 100%); color: var(--pine-deep); font-size: 0.86rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+    .recipient-item.is-sent .item-btn-wa { background: rgba(201, 169, 106, 0.18); color: var(--gold-light); border: 1px solid rgba(201, 169, 106, 0.45); }
+    .item-btn-sec { min-height: 48px; padding: 10px 13px; border-radius: 999px; border: 1px solid rgba(201, 169, 106, 0.34); background: rgba(15, 38, 31, 0.52); color: var(--ivory); font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; }
+    .item-btn-sec.is-copied { border-color: var(--gold-light); color: var(--gold-light); }
+    .app-footer { margin-top: 22px; font-size: 0.72rem; letter-spacing: 0.08em; color: rgba(246, 239, 224, 0.38); text-align: center; }
+
+    .toast {
+      position: fixed;
+      bottom: max(22px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ivory);
+      color: var(--pine-deep);
+      border: 1px solid var(--gold);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 50;
+      transition: opacity 0.26s ease, transform 0.28s var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      #snow-canvas { display: none !important; }
+      *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+      .card-3d-book.is-open .card-front-flap { opacity: 0; transform: none; }
+      .royal-mini-card { opacity: 1; transform: none; }
+      .gold-sweep-overlay { display: none !important; }
+    }
+
+    @media (max-width: 360px) {
+      .royal-deck-grid { gap: 7px; }
+      .royal-mini-card { min-height: 80px; }
+      .flip-card-wrap { width: min(290px, 88vw); min-height: 486px; }
+    }
+
+    @media (max-height: 680px) {
+      .card-3d-tilt { max-width: 288px; }
+      .cover-inner-border { padding: 20px 16px 18px; }
+      .cover-stage { margin: 2px 0 14px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <main class="app-shell" id="app-shell">
+    <!-- HALAMAN PRIBADI (tanpa link undangan) -->
+    <section id="private-view" class="hidden" aria-label="Kartu Natal Pribadi">
+      <svg class="private-star" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+        <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+      </svg>
+      <h1 class="private-title">Selamat Natal 2026</h1>
+      <p class="private-text">Tautan kartu ini bersifat pribadi. Silakan buka kartu ucapan Anda melalui tautan khusus yang dikirimkan secara langsung.</p>
+    </section>
+
+    <!-- =================================================================
+         MODE PENERIMA: 4 LANGKAH (Sampul -> Pesan -> 12 Kartu -> Balas WA)
+         ================================================================= -->
+    <section id="recipient-view" class="hidden" aria-label="Kartu Natal Interaktif">
+      <header class="progress-bar-wrap" id="progress-header">
+        <button type="button" class="nav-back-btn is-hidden" id="btn-back" aria-label="Kembali ke langkah sebelumnya">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="step-dots" id="step-dots" aria-label="Tahap kartu">
+          <span class="step-dot is-active"></span>
+          <span class="step-dot"></span>
+          <span class="step-dot"></span>
+          <span class="step-dot"></span>
+        </div>
+        <div class="nav-spacer" aria-hidden="true"></div>
+      </header>
+
+      <!-- LAYAR 1: SAMPUL 3D (Buka -> Klik "Selamat Natal" untuk lanjut) -->
+      <article class="screen is-active" data-step="0" id="screen-cover">
+        <p class="eyebrow">Natal 2026</p>
+        <div class="cover-stage">
+          <div class="card-3d-tilt" id="card-tilt" role="button" tabindex="0" aria-label="Ketuk untuk membuka kartu Natal">
+            <div class="card-3d-book" id="card-book">
+              <!-- Halaman dalam: wajib diklik untuk lanjut ke Pesan -->
+              <div class="card-inside-page" id="card-inside-page" role="button" tabindex="0" aria-label="Ketuk Selamat Natal untuk membaca pesan">
+                <div class="card-inside-frame">
+                  <svg class="inside-peek-star" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+                    <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+                  </svg>
+                  <div class="inside-peek-eyebrow">25 Desember 2026</div>
+                  <h2 class="inside-peek-title">Selamat<br>Natal</h2>
+                  <p class="inside-peek-verse">“Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi.”</p>
+                  <span class="inside-peek-ref">Lukas 2:14</span>
+                  <span class="inside-click-pill">Ketuk untuk membaca pesan</span>
+                </div>
+              </div>
+
+              <!-- Daun sampul depan -->
+              <div class="card-front-flap">
+                <div class="card-face card-front-face">
+                  <div class="card-foil-sheen" id="foil-sheen"></div>
+                  <div class="cover-inner-border">
+                    <span class="corner-flourish corner-tl"></span>
+                    <span class="corner-flourish corner-tr"></span>
+                    <span class="corner-flourish corner-bl"></span>
+                    <span class="corner-flourish corner-br"></span>
+
+                    <svg class="cover-sprig cover-sprig-tl" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                      <path d="M8 8 C 28 24, 46 38, 66 56"/>
+                      <path d="M18 16 L 14 30 M20 18 L 34 15 M30 26 L 24 41 M32 28 L 48 23 M42 36 L 36 52 M45 38 L 60 32 M55 47 L 48 61 M57 48 L 71 42"/>
+                    </svg>
+                    <svg class="cover-sprig cover-sprig-br" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                      <path d="M8 8 C 28 24, 46 38, 66 56"/>
+                      <path d="M18 16 L 14 30 M20 18 L 34 15 M30 26 L 24 41 M32 28 L 48 23 M42 36 L 36 52 M45 38 L 60 32 M55 47 L 48 61 M57 48 L 71 42"/>
+                    </svg>
+
+                    <div class="cover-top-group">
+                      <svg class="cover-star-emblem" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+                        <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+                        <path d="M24 12 L25.6 21 L34 24 L25.6 27 L24 36 L22.4 27 L14 24 L22.4 21 Z" opacity="0.55" transform="rotate(45 24 24)"/>
+                      </svg>
+                      <span class="cover-date-tag">Selamat Natal · 2026</span>
+                    </div>
+
+                    <div class="cover-center-group">
+                      <p class="cover-salutation" id="cover-salutation">Untuk sahabat baik,</p>
+                      <h1 class="cover-recipient" id="cover-recipient">Sahabat</h1>
+                      <div class="cover-divider" aria-hidden="true">
+                        <svg width="8" height="8" viewBox="0 0 10 10" fill="currentColor"><path d="M5 0L10 5L5 10L0 5Z"/></svg>
+                      </div>
+                      <p class="cover-from-label">Dari <strong id="cover-sender">Elia</strong></p>
+                    </div>
+
+                    <div class="cover-bottom-group">
+                      <div class="wax-seal-btn" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3 L18.2 13.8 L29 16 L18.2 18.2 L16 29 L13.8 18.2 L3 16 L13.8 13.8 Z"/></svg>
+                      </div>
+                      <div class="cover-tap-hint">Ketuk segel untuk membuka</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-face card-front-back" aria-hidden="true">
+                  <div class="card-front-back-inner">
+                    <svg width="38" height="38" viewBox="0 0 48 48" fill="#C9A96A" opacity="0.28">
+                      <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cover-actions">
+          <button type="button" class="btn btn-gold" id="btn-open-card">Buka Kartu Natal</button>
+          <button type="button" class="btn btn-gold hidden" id="btn-enter-message">
+            Lanjut Membaca Pesan
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+          </button>
+          <p class="cover-caption" id="cover-caption">Sentuh &amp; geser sampul untuk melihat kilau emasnya</p>
+        </div>
+      </article>
+
+      <!-- LAYAR 2: PESAN NATAL (Padat, Teologis & Bapa Gereja) -->
+      <article class="screen" data-step="1" id="screen-letter">
+        <p class="eyebrow">Pesan Natal</p>
+        <div class="letter-card">
+          <div class="letter-inner">
+            <svg class="letter-crest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 2v20M6 8h12"/>
+            </svg>
+            <div class="letter-theme-pill" id="letter-theme-pill">Ucapan untuk Teman</div>
+            <h2 class="letter-title" id="letter-title">Anugerah yang Membarui</h2>
+
+            <div class="letter-quote-block">
+              <p class="letter-quote-text" id="letter-quote-text"></p>
+              <span class="letter-quote-author" id="letter-quote-author"></span>
+            </div>
+
+            <p class="letter-greeting" id="letter-greeting">Hai Sahabat,</p>
+            <div class="letter-body" id="letter-body"></div>
+
+            <p class="letter-signoff" id="letter-signoff">Salam hangat,</p>
+            <p class="letter-sender" id="letter-sender">Elia</p>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-gold" id="btn-to-hope">
+          Cabut Kartu Harapan Anda
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+        </button>
+      </article>
+
+      <!-- LAYAR 3: 12 KARTU HARAPAN (Bingkai Emas Antik + Ayat Kecil + Download JPG) -->
+      <article class="screen" data-step="2" id="screen-hope">
+        <p class="eyebrow" id="hope-eyebrow">Kartu Harapan</p>
+        <h2 class="screen-title" id="hope-heading">Cabut Kartu Harapan Anda</h2>
+        <p class="screen-subtitle" id="hope-sub">Dua belas kartu penguatan disiapkan khusus untukmu. Pilih satu kartu yang memanggil hatimu.</p>
+
+        <!-- Grid 12 Kartu Tertutup -->
+        <div class="royal-deck-grid" id="royal-deck-grid" aria-label="Pilih satu dari dua belas Kartu Harapan"></div>
+        <p class="hope-reassurance" id="hope-reassurance">Kartu ini adalah penguatan rohani, bukan ramalan.</p>
+
+        <!-- Kartu Terpilih: Gaya Bingkai Emas Antik sesuai Referensi -->
+        <div class="reveal-stage hidden" id="reveal-stage">
+          <div class="reveal-aura" aria-hidden="true"></div>
+          <div class="flip-card-wrap" id="flip-card-wrap">
+            <!-- Belakang kartu -->
+            <div class="flip-face flip-face-back" aria-hidden="true">
+              <div class="royal-back-art">
+                <div class="royal-back-frame">
+                  <span class="royal-back-tab" id="flip-back-roman">I</span>
+                  <svg class="royal-back-star" viewBox="0 0 48 48" fill="currentColor">
+                    <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+                    <path d="M24 12 L25.6 21 L34 24 L25.6 27 L24 36 L22.4 27 L14 24 L22.4 21 Z" opacity="0.5" transform="rotate(45 24 24)"/>
+                  </svg>
+                  <svg class="royal-back-sun" viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <path d="M6 19a14 14 0 0 1 28 0M20 1v5M10 4l3 4M30 4l-3 4"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Depan kartu -->
+            <div class="flip-face flip-face-front">
+              <div class="gold-sweep-overlay" aria-hidden="true"></div>
+              <div class="arcana-outer" id="arcana-outer">
+                <div class="arcana-gold-line"></div>
+
+                <!-- Ornamen sudut sulur emas -->
+                <svg class="arcana-flourish af-tl" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                  <path d="M4 54 C4 28 8 10 26 8 C34 7 40 12 36 18 C32 23 24 21 24 15"/>
+                  <path d="M4 28 C12 28 18 22 18 14"/>
+                  <path d="M22 4 C24 10 28 12 34 10"/>
+                  <path d="M8 40 C13 40 16 36 16 32"/>
+                  <path d="M42 4 L52 4 M4 48 L4 58"/>
+                  <circle cx="14" cy="14" r="2" fill="currentColor" stroke="none"/>
+                </svg>
+                <svg class="arcana-flourish af-tr" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                  <path d="M4 54 C4 28 8 10 26 8 C34 7 40 12 36 18 C32 23 24 21 24 15"/>
+                  <path d="M4 28 C12 28 18 22 18 14"/>
+                  <path d="M22 4 C24 10 28 12 34 10"/>
+                  <path d="M8 40 C13 40 16 36 16 32"/>
+                  <path d="M42 4 L52 4 M4 48 L4 58"/>
+                  <circle cx="14" cy="14" r="2" fill="currentColor" stroke="none"/>
+                </svg>
+
+                <!-- Plakat nomor Romawi atas -->
+                <div class="arcana-roman-plate" id="arcana-roman-plate">VII</div>
+
+                <!-- Ilustrasi penuh bergaya lukisan suci & bingkai katedral -->
+                <div class="arcana-art-center">
+                  <svg class="arcana-artwork-svg" viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="arcana-artwork-svg"></svg>
+                </div>
+
+                <!-- Pita bawah: sunburst sudut + judul + ayat pendek kecil -->
+                <div class="arcana-bottom-band">
+                  <svg class="arcana-sun-corner asc-left" viewBox="0 0 40 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                    <path d="M2 20a14 14 0 0 1 28 0"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="6" y1="5" x2="9" y2="8"/>
+                    <line x1="26" y1="5" x2="23" y2="8"/>
+                    <line x1="1" y1="12" x2="5" y2="13"/>
+                    <line x1="31" y1="12" x2="27" y2="13"/>
+                  </svg>
+                  <svg class="arcana-sun-corner asc-right" viewBox="0 0 40 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                    <path d="M2 20a14 14 0 0 1 28 0"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="6" y1="5" x2="9" y2="8"/>
+                    <line x1="26" y1="5" x2="23" y2="8"/>
+                    <line x1="1" y1="12" x2="5" y2="13"/>
+                    <line x1="31" y1="12" x2="27" y2="13"/>
+                  </svg>
+
+                  <div class="arcana-title-row">
+                    <span class="arcana-title-dot"></span>
+                    <h3 class="arcana-title" id="arcana-title">Harapan</h3>
+                    <span class="arcana-title-dot"></span>
+                  </div>
+                  <p class="arcana-verse-mini" id="arcana-verse-mini"></p>
+                  <span class="arcana-ref-mini" id="arcana-ref-mini">Yeremia 29:11</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel Arti Kartu (setelah klik "Lihat Arti Kartu") -->
+        <div class="meaning-panel hidden" id="meaning-panel" aria-live="polite">
+          <div class="meaning-panel-inner">
+            <div class="meaning-kicker">Arti &amp; Penguatan</div>
+            <h3 class="meaning-title" id="meaning-title">Harapan</h3>
+            <p class="meaning-text" id="meaning-text"></p>
+            <p class="meaning-verse-quote" id="meaning-verse-quote"></p>
+            <span class="meaning-ref-badge" id="meaning-ref">Yeremia 29:11</span>
+          </div>
+        </div>
+
+        <div class="gift-actions">
+          <button type="button" class="btn btn-gold hidden" id="btn-see-meaning">Lihat Arti Kartu</button>
+          <button type="button" class="btn btn-outline hidden" id="btn-download-jpg">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Simpan Kartu (JPG)
+          </button>
+          <button type="button" class="btn btn-gold hidden" id="btn-to-reply">
+            Lanjut untuk Membalas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="btn-ghost hidden" id="btn-redeal-cards">Cabut kartu lain</button>
+        </div>
+      </article>
+
+      <!-- LAYAR 4: PENUTUP & BALAS VIA WA -->
+      <article class="screen" data-step="3" id="screen-reply">
+        <p class="eyebrow">Terima Kasih</p>
+        <h2 class="screen-title">Selamat Natal!</h2>
+        <p class="screen-subtitle">Kalau berkenan, kirim balasan singkat lewat WhatsApp — pasti sangat berarti bagi pengirim.</p>
+
+        <div class="reply-card">
+          <div class="reply-summary-grid">
+            <div class="summary-cell">
+              <span class="summary-label">Kartu Harapan</span>
+              <span class="summary-value" id="summary-card-title">—</span>
+            </div>
+            <div class="summary-cell">
+              <span class="summary-label">Rujukan Ayat</span>
+              <span class="summary-value" id="summary-card-ref">—</span>
+            </div>
+          </div>
+
+          <label class="reply-field-label" for="reply-message">Pesan balasan (bisa diedit):</label>
+          <textarea class="reply-textarea" id="reply-message"></textarea>
+        </div>
+
+        <div class="reply-actions">
+          <a class="btn btn-berry" id="btn-wa-reply" href="https://wa.me/" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.83-.11-.42-.14-.96-.31-1.66-.61-2.91-1.26-4.82-4.2-4.96-4.4-.15-.19-1.19-1.58-1.19-3.01 0-1.44.75-2.14 1.02-2.43.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.09 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+            </svg>
+            Balas via WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline" id="btn-replay-card">Buka Ulang Kartu</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- GERBANG KHUSUS PEMILIK (#pembuat) -->
+    <section id="owner-gate-view" class="hidden" aria-label="Akses Pembuat">
+      <svg class="private-star" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+        <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+      </svg>
+      <p class="eyebrow">Akses Pemilik</p>
+      <h1 class="private-title" style="font-size: 1.38rem; margin-bottom: 14px;">Ruang Pembuat Kartu</h1>
+      <form id="owner-gate-form" novalidate>
+        <div class="form-group" style="text-align: left; margin-bottom: 14px;">
+          <label class="form-label" for="input-owner-code" style="display:block; margin-bottom:7px;">Kode Akses</label>
+          <input type="password" id="input-owner-code" class="form-input" placeholder="Masukkan kode pemilik" autocomplete="current-password">
+        </div>
+        <p class="gen-error hidden" id="owner-gate-error" role="alert"></p>
+        <button type="submit" class="btn btn-gold">Masuk ke Pembuat</button>
+      </form>
+    </section>
+
+    <!-- GENERATOR MASSAL (hanya pemilik) -->
+    <section id="generator-view" class="hidden" aria-label="Pembuat Kartu Natal">
+      <div class="gen-header">
+        <svg class="gen-star" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+          <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+        </svg>
+        <p class="eyebrow">Mode Pemilik · Natal 2026</p>
+        <h1 class="gen-title">Pembuat Kartu Natal</h1>
+        <p class="gen-subtitle">Siapkan link kartu pribadi untuk teman serta orang tua, cici, dan koko di gereja. Halaman ini hanya terbuka bagi Anda.</p>
+      </div>
+
+      <form class="gen-panel" id="generator-form" novalidate>
+        <div class="form-group">
+          <div class="form-label-row"><label class="form-label" for="input-sender">Nama Pengirim</label></div>
+          <input type="text" id="input-sender" class="form-input" placeholder="Contoh: Elia" autocomplete="name" maxlength="60">
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row"><span class="form-label">Tema Kartu</span></div>
+          <div class="theme-grid" id="theme-grid">
+            <label class="theme-option is-selected">
+              <input type="radio" name="tema" value="teman" checked>
+              <span class="theme-option-name">Teman</span>
+              <span class="theme-option-desc">Athanasius</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="tema" value="dewasa">
+              <span class="theme-option-name">Dewasa</span>
+              <span class="theme-option-desc">Orang tua, cici &amp; koko gereja</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label class="form-label" for="input-names">Daftar Nama Penerima</label>
+            <button type="button" class="form-mini-action" id="btn-fill-sample">Isi contoh</button>
+          </div>
+          <textarea id="input-names" class="form-textarea" placeholder="Satu nama per baris, misalnya:&#10;Budi Santoso&#10;Ko Hendra&#10;Ci Mei Ling"></textarea>
+          <div class="form-hint">
+            <span>Mendukung spasi, titik &amp; gelar (mis. Pdt.)</span>
+            <span class="count-badge" id="name-count-badge">0 nama</span>
+          </div>
+        </div>
+
+        <details class="wa-template-details">
+          <summary>Ubah templat pesan WhatsApp</summary>
+          <div class="wa-template-body">
+            <textarea id="input-wa-template" class="form-textarea" style="min-height: 118px; font-size: 14px;"></textarea>
+            <div class="form-hint">
+              <span>Variabel: <code>{nama}</code>, <code>{pengirim}</code>, <code>{link}</code></span>
+              <button type="button" class="form-mini-action" id="btn-reset-template">Kembalikan bawaan</button>
+            </div>
+          </div>
+        </details>
+
+        <p class="gen-error hidden" id="gen-error" role="alert"></p>
+        <button type="submit" class="btn btn-gold" id="btn-generate">Buat Daftar Link Kartu</button>
+      </form>
+
+      <div id="local-file-tip" class="local-tip hidden">
+        Saat ini halaman dibuka dari file lokal. Link bisa diuji langsung di tab ini, namun penerima baru bisa membukanya setelah folder di-deploy ke Netlify Drop, Vercel, atau GitHub Pages.
+      </div>
+
+      <section id="generated-results" class="hidden" aria-live="polite">
+        <div class="results-summary">
+          <div class="results-summary-top">
+            <div class="results-count" id="results-count">0 Kartu Siap</div>
+            <div class="results-sent-pill" id="results-sent-pill">0 / 0 dibuka di WA</div>
+          </div>
+          <div class="results-progress-track"><div class="results-progress-fill" id="results-progress-fill"></div></div>
+          <div class="results-bulk-actions">
+            <button type="button" class="chip-btn" id="btn-copy-all">Salin Semua Link</button>
+            <button type="button" class="chip-btn" id="btn-reset-sent">Reset Status</button>
+            <button type="button" class="chip-btn" id="btn-clear-all">Hapus Daftar</button>
+            <button type="button" class="chip-btn" id="btn-owner-logout">Kunci Kembali</button>
+          </div>
+        </div>
+        <div class="recipient-list" id="recipient-list"></div>
+      </section>
+
+      <footer class="app-footer">Kartu Natal Interaktif · Ruang Pemilik · 2026</footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const OWNER_PASSCODE = 'elia2026';
+      const OWNER_SESSION_KEY = 'kartu_natal_owner_unlocked_v1';
+      const STORAGE_KEY = 'kartu_natal_generator_v1';
+
+      /* =================================================================
+         TEMA PENERIMA: TEMAN (Athanasius) & DEWASA (Irenaeus)
+         ================================================================= */
+      const THEMES = {
+        teman: {
+          label: 'Ucapan untuk Teman',
+          coverSalutation: 'Untuk sahabat baik,',
+          title: 'Anugerah yang Membarui',
+          quoteText: '“Ia menjadi manusia agar kita dapat dibawa masuk ke dalam kehidupan Allah.”',
+          quoteAuthor: 'St. Athanasius dari Aleksandria · De Incarnatione 54',
+          greeting: (name) => `Hai ${name},`,
+          paragraphs: [
+            'Inkarnasi bukan sekadar peringatan tahunan, melainkan undangan agar hidup kita diperbarui dari dalam oleh kasih Sang Juruselamat yang rela datang mendekat.',
+            'Di Natal tahun ini, rindu saya sederhana: kiranya kita semakin intim berjalan dekat dengan Tuhan, dan melangkah ke tahun yang baru dengan hidup yang membawa kebaikan serta dampak yang berarti.'
+          ],
+          signoff: 'Salam hangat,'
+        },
+        dewasa: {
+          label: 'Ucapan Natal',
+          coverSalutation: 'Dengan penuh hormat & kasih, kepada',
+          title: 'Hidup yang Memuliakan-Nya',
+          quoteText: '“Kemuliaan Allah adalah manusia yang hidup sepenuhnya.”',
+          quoteAuthor: 'St. Irenaeus dari Lyons · Adversus Haereses IV.20.7',
+          greeting: (name) => `Shalom ${name},`,
+          paragraphs: [
+            'Kelahiran Kristus menyatakan kesetiaan Allah yang memulihkan hidup kita agar berbuah dalam kasih, hikmat, dan teladan iman. Terima kasih atas perhatian dan teladan yang selalu menguatkan.',
+            'Doa saya di Natal tahun ini: kiranya kita semakin mendekat kepada Tuhan dalam setiap musim, serta setiap langkah dan pelayanan boleh semakin berdampak bagi banyak orang.'
+          ],
+          signoff: 'Dalam kasih Kristus,'
+        }
+      };
+
+      /* =================================================================
+         PALET & ENGINE ILUSTRASI LUKISAN SUCI BERGAYA KARTU KUNO
+         ================================================================= */
+      const PALETTES = {
+        dawn: {
+          bg: 'radial-gradient(ellipse 95% 65% at 50% 35%, #F2B284 0%, #9E4F61 46%, #29223B 100%)',
+          skyTop: '#241E36', skyMid: '#9B4C5E', skyGlow: '#F7C894', hillBack: '#3C273B', hillFront: '#1A1424', water: '#58334A', accent: '#FCE3B2'
+        },
+        sapphire: {
+          bg: 'radial-gradient(ellipse 95% 65% at 50% 34%, #4B76AD 0%, #1F345B 52%, #0A1224 100%)',
+          skyTop: '#0A1224', skyMid: '#1F3A68', skyGlow: '#9AC0EC', hillBack: '#152544', hillFront: '#091020', water: '#1A345B', accent: '#E8F2FF'
+        },
+        emerald: {
+          bg: 'radial-gradient(ellipse 95% 65% at 50% 34%, #579B74 0%, #1F533D 54%, #091E16 100%)',
+          skyTop: '#081C14', skyMid: '#1F533D', skyGlow: '#BEE3AE', hillBack: '#143A2A', hillFront: '#091A13', water: '#184433', accent: '#F2E7BE'
+        },
+        crimson: {
+          bg: 'radial-gradient(ellipse 92% 64% at 50% 36%, #B4454C 0%, #641D24 54%, #230A0D 100%)',
+          skyTop: '#230A0D', skyMid: '#6E2229', skyGlow: '#F2A38C', hillBack: '#421217', hillFront: '#1A0709', water: '#4F181E', accent: '#FFE4BA'
+        },
+        amber: {
+          bg: 'radial-gradient(ellipse 92% 64% at 50% 34%, #D7A452 0%, #754D26 54%, #22150B 100%)',
+          skyTop: '#21150B', skyMid: '#7B5128', skyGlow: '#FCE09B', hillBack: '#4A3017', hillFront: '#1C1108', water: '#5E3D1E', accent: '#FFF1C9'
+        },
+        plum: {
+          bg: 'radial-gradient(ellipse 95% 65% at 50% 34%, #896094 0%, #43284F 54%, #170D1F 100%)',
+          skyTop: '#160D1E', skyMid: '#4A2C58', skyGlow: '#E6B8D6', hillBack: '#2D1A38', hillFront: '#120A19', water: '#392246', accent: '#FBE6D4'
+        }
+      };
+
+      const MOTIF_ART = {
+        sunrise: `
+          <!-- Matahari terbit megah dengan pantulan air & burung -->
+          <circle cx="150" cy="238" r="56" fill="url(#goldOrb)" opacity="0.96"/>
+          <circle cx="150" cy="238" r="76" fill="none" stroke="#FFF2CC" stroke-width="1.4" stroke-opacity="0.45"/>
+          <circle cx="150" cy="238" r="96" fill="none" stroke="#FFF2CC" stroke-width="0.9" stroke-dasharray="4 6" stroke-opacity="0.35"/>
+          <path d="M98 164 Q106 156 114 163 Q122 156 130 164" fill="none" stroke="#FFF3D4" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+          <path d="M174 146 Q180 140 186 145 Q192 140 198 146" fill="none" stroke="#FFF3D4" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+          <g fill="#FDE6A8" opacity="0.78">
+            <rect x="116" y="302" width="68" height="3.5" rx="2"/><rect x="128" y="311" width="44" height="3" rx="1.5"/>
+            <rect x="136" y="319" width="28" height="2.5" rx="1.2"/>
+          </g>
+        `,
+        sprout: `
+          <!-- Tunas kehidupan & bunga emas tumbuh dari batu kuno -->
+          <path d="M88 326 Q150 302 212 326 L224 342 L76 342 Z" fill="#2A241E" stroke="#C9A96A" stroke-width="1.2"/>
+          <path d="M150 318 C150 272 146 226 150 182" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M149 266 C118 266 96 244 100 218 C126 218 146 240 149 266 Z" fill="url(#leafGrad)" stroke="#F6E5B8" stroke-width="1.2"/>
+          <path d="M151 244 C184 244 206 222 200 196 C174 196 154 218 151 244 Z" fill="url(#leafGrad)" stroke="#F6E5B8" stroke-width="1.2"/>
+          <path d="M148 206 C126 202 114 184 122 164 C138 170 146 186 148 206 Z" fill="url(#goldGrad)" stroke="#FFF5D8" stroke-width="1"/>
+          <path d="M150 162 C136 176 138 192 150 194 C162 192 164 176 150 162 Z" fill="#FFF2CE" stroke="#C9A96A" stroke-width="1.2"/>
+          <circle cx="150" cy="146" r="24" fill="url(#softHalo)"/>
+        `,
+        compass: `
+          <!-- Kompas astrolabe kerajaan berbingkai emas -->
+          <circle cx="150" cy="208" r="78" fill="#0F1F38" fill-opacity="0.72" stroke="url(#goldGrad)" stroke-width="4"/>
+          <circle cx="150" cy="208" r="66" fill="none" stroke="#F4E2B0" stroke-width="1.2" stroke-dasharray="3 4"/>
+          <circle cx="150" cy="208" r="52" fill="#183258" fill-opacity="0.65" stroke="#C9A96A" stroke-width="1.4"/>
+          <path d="M150 132 L162 196 L226 208 L162 220 L150 284 L138 220 L74 208 L138 196 Z" fill="url(#goldGrad)" stroke="#FFF2CC" stroke-width="1"/>
+          <path d="M150 156 L158 200 L202 208 L158 216 L150 260 L142 216 L98 208 L142 200 Z" fill="#FFF2D0" opacity="0.55" transform="rotate(45 150 208)"/>
+          <circle cx="150" cy="208" r="11" fill="#7D2E33" stroke="#FFF1C9" stroke-width="2"/>
+          <circle cx="150" cy="116" r="8" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+        `,
+        lamp: `
+          <!-- Lentera bait suci menggantung dengan cahaya hangat -->
+          <line x1="150" y1="30" x2="150" y2="122" stroke="url(#goldGrad)" stroke-width="3"/>
+          <circle cx="150" cy="126" r="8" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+          <path d="M126 146 L174 146 L162 134 L138 134 Z" fill="url(#goldGrad)" stroke="#FFF0C4" stroke-width="1"/>
+          <path d="M118 146 L182 146 L192 232 L150 264 L108 232 Z" fill="url(#goldOrb)" fill-opacity="0.35" stroke="url(#goldGrad)" stroke-width="3"/>
+          <path d="M132 148 L128 230 M168 148 L172 230 M150 148 L150 262" stroke="#F6E5B8" stroke-width="1.4" opacity="0.7"/>
+          <path d="M150 176 C160 190 164 202 158 214 C154 220 146 220 142 214 C136 202 140 190 150 176 Z" fill="#FFF7D8"/>
+          <circle cx="150" cy="202" r="48" fill="url(#softHalo)"/>
+          <path d="M138 264 L162 264 L150 282 Z" fill="url(#goldGrad)"/>
+        `,
+        hourglass: `
+          <!-- Jam pasir kerajaan berisi debu bintang emas -->
+          <rect x="104" y="128" width="92" height="10" rx="4" fill="url(#goldGrad)" stroke="#FFF2CC" stroke-width="1"/>
+          <rect x="104" y="278" width="92" height="10" rx="4" fill="url(#goldGrad)" stroke="#FFF2CC" stroke-width="1"/>
+          <line x1="114" y1="138" x2="114" y2="278" stroke="url(#goldGrad)" stroke-width="3"/>
+          <line x1="186" y1="138" x2="186" y2="278" stroke="url(#goldGrad)" stroke-width="3"/>
+          <path d="M122 138 C122 184 146 198 150 208 C154 198 178 184 178 138 Z" fill="#FBECC4" fill-opacity="0.22" stroke="#F3E0B0" stroke-width="1.6"/>
+          <path d="M122 278 C122 232 146 218 150 208 C154 218 178 232 178 278 Z" fill="#FBECC4" fill-opacity="0.22" stroke="#F3E0B0" stroke-width="1.6"/>
+          <path d="M130 164 Q150 174 170 164 C166 186 154 198 150 206 C146 198 134 186 130 164 Z" fill="url(#goldGrad)" opacity="0.88"/>
+          <path d="M126 276 C132 252 146 244 150 244 C154 244 168 252 174 276 Z" fill="url(#goldGrad)"/>
+          <line x1="150" y1="208" x2="150" y2="246" stroke="#FFF1C9" stroke-width="2" stroke-dasharray="3 3"/>
+        `,
+        star: `
+          <!-- Bintang Betlehem agung memancarkan kerucut terang ke bukit -->
+          <polygon points="150,152 68,360 232,360" fill="url(#beamCone)" opacity="0.45"/>
+          <circle cx="150" cy="152" r="56" fill="url(#softHalo)"/>
+          <path d="M150 76 L160 140 L224 152 L160 164 L150 236 L140 164 L76 152 L140 140 Z" fill="url(#goldGrad)" stroke="#FFF7DC" stroke-width="1.4"/>
+          <path d="M150 108 L156 144 L192 152 L156 160 L150 196 L144 160 L108 152 L144 144 Z" fill="#FFF7DC" transform="rotate(45 150 152)" opacity="0.85"/>
+          <circle cx="150" cy="152" r="10" fill="#FFFFFF"/>
+        `,
+        droplets: `
+          <!-- Air kehidupan memancar & berkilau di atas taman -->
+          <path d="M150 124 C120 168 102 198 102 224 A48 48 0 0 0 198 224 C198 198 180 168 150 124 Z" fill="url(#waterOrb)" stroke="#F6E9C8" stroke-width="2"/>
+          <path d="M132 214 A22 26 0 0 0 152 246" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.68"/>
+          <path d="M114 148 C104 164 98 176 98 186 A16 16 0 0 0 130 186" fill="none" stroke="#E8F8F5" stroke-width="1.5" opacity="0.6"/>
+          <ellipse cx="150" cy="296" rx="74" ry="13" fill="none" stroke="#DDF5EA" stroke-width="1.8" opacity="0.72"/>
+          <ellipse cx="150" cy="296" rx="46" ry="7" fill="none" stroke="#FFF1C9" stroke-width="1.4" opacity="0.82"/>
+        `,
+        wheat: `
+          <!-- Berkas gandum emas berlimpah di ladang bercahaya -->
+          <g stroke="url(#goldGrad)" fill="url(#goldGrad)" stroke-width="2" stroke-linecap="round">
+            <path d="M150 296 Q150 212 150 136" fill="none" stroke-width="3"/>
+            <path d="M148 296 Q126 226 112 156" fill="none" stroke-width="2.4"/>
+            <path d="M152 296 Q174 226 188 156" fill="none" stroke-width="2.4"/>
+            <ellipse cx="144" cy="148" rx="6" ry="13" transform="rotate(-24 144 148)"/>
+            <ellipse cx="156" cy="148" rx="6" ry="13" transform="rotate(24 156 148)"/>
+            <ellipse cx="143" cy="172" rx="6" ry="13" transform="rotate(-26 143 172)"/>
+            <ellipse cx="157" cy="172" rx="6" ry="13" transform="rotate(26 157 172)"/>
+            <ellipse cx="143" cy="196" rx="6" ry="13" transform="rotate(-26 143 196)"/>
+            <ellipse cx="157" cy="196" rx="6" ry="13" transform="rotate(26 157 196)"/>
+            <ellipse cx="109" cy="166" rx="5" ry="11" transform="rotate(-32 109 166)"/>
+            <ellipse cx="118" cy="184" rx="5" ry="11" transform="rotate(14 118 184)"/>
+            <ellipse cx="191" cy="166" rx="5" ry="11" transform="rotate(32 191 166)"/>
+            <ellipse cx="182" cy="184" rx="5" ry="11" transform="rotate(-14 182 184)"/>
+          </g>
+          <path d="M132 254 L168 254" stroke="#7D2E33" stroke-width="6" stroke-linecap="round"/>
+          <path d="M134 254 L166 254" stroke="#F4E2B0" stroke-width="1.5" stroke-linecap="round"/>
+        `,
+        staff: `
+          <!-- Tongkat gembala berukir emas di tepi air tenang -->
+          <circle cx="150" cy="190" r="64" fill="url(#softHalo)"/>
+          <path d="M164 316 L164 156 A32 32 0 1 0 100 156 C100 172 114 176 118 164" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round"/>
+          <path d="M164 316 L164 156 A32 32 0 1 0 100 156" fill="none" stroke="#FFF4D4" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+          <path d="M148 214 L180 214 M156 196 L156 238" stroke="#FFF4D4" stroke-width="2" opacity="0.7"/>
+          <ellipse cx="150" cy="316" rx="78" ry="10" fill="#B8F0DA" fill-opacity="0.22" stroke="#DCEFE6" stroke-width="1.2"/>
+        `,
+        hands: `
+          <!-- Tangan menadah berkat bercahaya di bawah sinar surga -->
+          <circle cx="150" cy="176" r="46" fill="url(#softHalo)"/>
+          <path d="M150 144 L156 168 L180 174 L156 180 L150 204 L144 180 L120 174 L144 168 Z" fill="url(#goldGrad)" stroke="#FFF7DC" stroke-width="1.2"/>
+          <path d="M76 266 C98 240 124 236 146 252 L148 278 C118 282 94 282 76 266 Z" fill="#E8C699" stroke="#9F7844" stroke-width="1.4"/>
+          <path d="M224 266 C202 240 176 236 154 252 L152 278 C182 282 206 282 224 266 Z" fill="#E8C699" stroke="#9F7844" stroke-width="1.4"/>
+          <path d="M112 242 C126 226 142 228 150 242 C158 228 174 226 188 242" fill="none" stroke="#FFF1C9" stroke-width="1.8" stroke-linecap="round"/>
+        `,
+        home: `
+          <!-- Rumah bercahaya hangat di tengah cemara & malam berbintang -->
+          <polygon points="94,218 150,164 206,218" fill="#7D2E33" stroke="#F4E2B0" stroke-width="2"/>
+          <rect x="104" y="218" width="92" height="72" fill="#F2E2BF" stroke="#2B2018" stroke-width="1.8"/>
+          <path d="M138 290 L138 248 A12 12 0 0 1 162 248 L162 290 Z" fill="#F6C86E" stroke="#5A331C" stroke-width="2"/>
+          <rect x="114" y="236" width="16" height="18" rx="2" fill="#FFE8A3" stroke="#5A331C" stroke-width="1.5"/>
+          <rect x="170" y="236" width="16" height="18" rx="2" fill="#FFE8A3" stroke="#5A331C" stroke-width="1.5"/>
+          <polygon points="64,290 82,226 100,290" fill="#13382A" stroke="#C9A96A" stroke-width="1"/>
+          <polygon points="200,290 218,226 236,290" fill="#13382A" stroke="#C9A96A" stroke-width="1"/>
+          <path d="M150 184 L150 202 M143 191 L157 191" stroke="#FBECC8" stroke-width="1.8" stroke-linecap="round"/>
+        `,
+        cup: `
+          <!-- Piala syukur kerajaan emas dengan sulur anggur & cahaya -->
+          <circle cx="150" cy="176" r="54" fill="url(#softHalo)"/>
+          <path d="M108 148 L192 148 C192 204 168 226 150 226 C132 226 108 204 108 148 Z" fill="url(#goldGrad)" stroke="#FFF2CE" stroke-width="1.8"/>
+          <ellipse cx="150" cy="148" rx="42" ry="9" fill="#8D2B33" stroke="#FFF2CE" stroke-width="1.5"/>
+          <rect x="142" y="226" width="16" height="44" fill="url(#goldGrad)" stroke="#FFF2CE" stroke-width="1.2"/>
+          <circle cx="150" cy="248" r="9" fill="#7D2E33" stroke="#FFF2CE" stroke-width="1.5"/>
+          <path d="M116 284 L184 284 L172 270 L128 270 Z" fill="url(#goldGrad)" stroke="#FFF2CE" stroke-width="1.4"/>
+          <path d="M150 106 L154 126 L174 130 L154 134 L150 154 L146 134 L126 130 L146 126 Z" fill="#FFF7DC"/>
+        `,
+        olive: `
+          <!-- Merpati putih pembawa ranting zaitun damai -->
+          <circle cx="150" cy="186" r="68" fill="url(#softHalo)"/>
+          <path d="M154 196 C126 174 96 144 92 126 C120 132 144 156 156 176 C168 150 198 130 220 132 C214 158 190 184 168 198 C184 212 194 230 184 244 C162 236 146 226 132 234 C118 242 104 232 104 218 C118 212 134 206 154 196 Z" fill="#FFF9EA" stroke="#DFC88E" stroke-width="1.6"/>
+          <circle cx="122" cy="214" r="2.2" fill="#2A241E"/>
+          <path d="M98 222 L84 228 L98 232 Z" fill="#D9A84E"/>
+          <path d="M88 228 C72 236 62 252 54 264" fill="none" stroke="#8CC48E" stroke-width="2" stroke-linecap="round"/>
+          <ellipse cx="72" cy="242" rx="7" ry="3.5" transform="rotate(-24 72 242)" fill="#A6D99C"/>
+          <ellipse cx="64" cy="254" rx="7" ry="3.5" transform="rotate(24 64 254)" fill="#A6D99C"/>
+        `,
+        breeze: `
+          <!-- Angin sejuk kelegaan & kelopak cahaya mengalir lembut -->
+          <circle cx="150" cy="196" r="64" fill="url(#softHalo)"/>
+          <path d="M52 174 C96 144 146 144 184 166 C206 178 224 166 222 148 C220 134 202 130 194 142" fill="none" stroke="#FFF1C9" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M44 208 C102 184 160 184 214 208 C236 218 248 202 242 186" fill="none" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M68 242 C112 222 158 224 196 244 C216 254 228 242 222 230" fill="none" stroke="#F8E7BD" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+          <ellipse cx="96" cy="144" rx="6" ry="3" transform="rotate(-25 96 144)" fill="#FFE6CC"/>
+          <ellipse cx="212" cy="232" rx="6" ry="3" transform="rotate(20 212 232)" fill="#FFE6CC"/>
+          <ellipse cx="144" cy="254" rx="5" ry="2.5" transform="rotate(-12 144 254)" fill="#FFF2CE"/>
+        `,
+        moon: `
+          <!-- Bulan sabit perak-emas memeluk bintang & bunga malam -->
+          <circle cx="150" cy="194" r="68" fill="url(#softHalo)"/>
+          <path d="M180 134 A62 62 0 1 0 180 254 A48 52 0 1 1 180 134 Z" fill="url(#goldGrad)" stroke="#FFF7DC" stroke-width="1.6"/>
+          <path d="M182 178 L186 192 L200 196 L186 200 L182 214 L178 200 L164 196 L178 192 Z" fill="#FFF7DC"/>
+          <circle cx="122" cy="158" r="2.2" fill="#FFF7DC"/>
+          <circle cx="206" cy="154" r="2.5" fill="#FFF7DC"/>
+        `,
+        candle: `
+          <!-- Lilin altar menyala tenang dalam relung katedral -->
+          <path d="M110 296 L110 156 A40 40 0 0 1 190 156 L190 296 Z" fill="#180D22" fill-opacity="0.55" stroke="#DFC488" stroke-width="1.5"/>
+          <circle cx="150" cy="164" r="52" fill="url(#softHalo)"/>
+          <path d="M150 128 C162 146 164 162 156 172 C152 176 148 176 144 172 C136 162 138 146 150 128 Z" fill="#FFEAA7"/>
+          <path d="M150 144 C156 154 156 164 150 168 C144 164 144 154 150 144 Z" fill="#FFFFFF"/>
+          <rect x="136" y="176" width="28" height="74" rx="4" fill="#FAF0D7" stroke="#C9A96A" stroke-width="1.4"/>
+          <path d="M124 250 L176 250 L164 266 L136 266 Z" fill="url(#goldGrad)"/>
+          <rect x="144" y="266" width="12" height="22" fill="url(#goldGrad)"/>
+          <path d="M122 296 L178 296 L168 288 L132 288 Z" fill="url(#goldGrad)"/>
+        `,
+        ring: `
+          <!-- Pelangi perjanjian & cincin kesetiaan kekal -->
+          <path d="M62 246 A88 88 0 0 1 238 246" fill="none" stroke="#F4A88E" stroke-width="7" stroke-opacity="0.72"/>
+          <path d="M74 246 A76 76 0 0 1 226 246" fill="none" stroke="#FCE09B" stroke-width="6" stroke-opacity="0.82"/>
+          <path d="M86 246 A64 64 0 0 1 214 246" fill="none" stroke="#A6D9B8" stroke-width="5" stroke-opacity="0.7"/>
+          <circle cx="150" cy="212" r="44" fill="none" stroke="url(#goldGrad)" stroke-width="10"/>
+          <circle cx="150" cy="212" r="44" fill="none" stroke="#FFF7DC" stroke-width="1.8"/>
+          <path d="M150 156 L154 166 L164 170 L154 174 L150 184 L146 174 L136 170 L146 166 Z" fill="#FFF7DC"/>
+        `,
+        shield: `
+          <!-- Perisai kerajaan bersalib emas di atas benteng -->
+          <circle cx="150" cy="204" r="72" fill="url(#softHalo)"/>
+          <path d="M96 140 L150 124 L204 140 L204 202 C204 248 176 278 150 292 C124 278 96 248 96 202 Z" fill="#1C345B" stroke="url(#goldGrad)" stroke-width="6"/>
+          <path d="M106 148 L150 135 L194 148 L194 200 C194 240 170 266 150 278 C130 266 106 240 106 200 Z" fill="none" stroke="#F4E2B0" stroke-width="1.4"/>
+          <path d="M150 154 L150 256 M118 190 L182 190" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round"/>
+          <path d="M150 154 L150 256 M118 190 L182 190" stroke="#FFF7DC" stroke-width="2" stroke-linecap="round"/>
+        `,
+        mountain: `
+          <!-- Puncak gunung megah & rajawali terbang ke arah cahaya -->
+          <polygon points="44,306 116,174 176,306" fill="#173D2D" stroke="#DFC488" stroke-width="1.5"/>
+          <polygon points="104,306 174,154 252,306" fill="#1E4D3A" stroke="#DFC488" stroke-width="1.5"/>
+          <polygon points="174,154 152,202 174,192 196,204" fill="#F6EEDD"/>
+          <polygon points="116,174 98,208 116,200 132,208" fill="#F6EEDD"/>
+          <path d="M98 134 Q124 114 150 134 Q176 114 202 134 Q176 128 150 142 Q124 128 98 134 Z" fill="url(#goldGrad)" stroke="#FFF4D4" stroke-width="1.2"/>
+        `,
+        flame: `
+          <!-- Nyala api suci pada pedupaan emas kerajaan -->
+          <circle cx="150" cy="186" r="68" fill="url(#softHalo)"/>
+          <path d="M150 108 C178 148 192 176 184 208 C178 228 164 238 150 238 C136 238 122 228 116 208 C108 176 122 148 150 108 Z" fill="#F59E42" stroke="#FFF1C9" stroke-width="1.6"/>
+          <path d="M150 140 C166 168 172 188 166 210 C162 222 156 228 150 228 C144 228 138 222 134 210 C128 188 134 168 150 140 Z" fill="#FFE68C"/>
+          <path d="M114 238 L186 238 L172 264 L128 264 Z" fill="url(#goldGrad)" stroke="#FFF2CE" stroke-width="1.4"/>
+          <path d="M126 292 L174 292 L158 264 L142 264 Z" fill="url(#goldGrad)"/>
+        `,
+        footsteps: `
+          <!-- Jembatan batu kuno & jalan cahaya menuju ufuk emas -->
+          <circle cx="150" cy="144" r="46" fill="url(#softHalo)"/>
+          <path d="M138 192 C142 176 158 176 162 192 L188 318 L112 318 Z" fill="url(#goldGrad)" opacity="0.88"/>
+          <path d="M40 248 Q150 202 260 248 L260 270 Q150 226 40 270 Z" fill="#4A3828" stroke="#E5CC92" stroke-width="1.8"/>
+          <path d="M56 238 L56 254 M96 222 L96 238 M150 212 L150 228 M204 222 L204 238 M244 238 L244 254" stroke="#E5CC92" stroke-width="2"/>
+          <circle cx="150" cy="144" r="16" fill="#FFF4D4"/>
+        `,
+        crown: `
+          <!-- Mahkota kemuliaan berhias batu delima & sinar pagi -->
+          <circle cx="150" cy="198" r="68" fill="url(#softHalo)"/>
+          <path d="M84 242 L74 166 L118 202 L150 144 L182 202 L226 166 L216 242 Z" fill="url(#goldGrad)" stroke="#FFF5D8" stroke-width="2"/>
+          <rect x="84" y="242" width="132" height="20" rx="5" fill="url(#goldGrad)" stroke="#FFF5D8" stroke-width="1.8"/>
+          <circle cx="74" cy="160" r="6" fill="#FFF5D8"/>
+          <circle cx="150" cy="138" r="8" fill="#FFF5D8"/>
+          <circle cx="226" cy="160" r="6" fill="#FFF5D8"/>
+          <circle cx="150" cy="252" r="6" fill="#8B262D" stroke="#FFF5D8" stroke-width="1.2"/>
+          <circle cx="114" cy="252" r="4.5" fill="#1F533D" stroke="#FFF5D8" stroke-width="1"/>
+          <circle cx="186" cy="252" r="4.5" fill="#1F533D" stroke="#FFF5D8" stroke-width="1"/>
+        `,
+        heart: `
+          <!-- Hati suci bercahaya dilingkari daun salam emas -->
+          <circle cx="150" cy="196" r="72" fill="url(#softHalo)"/>
+          <path d="M150 264 C150 264 84 222 84 174 A34 34 0 0 1 150 156 A34 34 0 0 1 216 174 C216 222 150 264 150 264 Z" fill="url(#rubyGrad)" stroke="#F6E5B8" stroke-width="2.6"/>
+          <path d="M150 132 L150 112 M136 122 L150 112 L164 122" fill="none" stroke="#FFF2CE" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M126 170 C114 176 112 192 120 202" fill="none" stroke="#FFD6D6" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+        `,
+        anchor: `
+          <!-- Jangkar harapan emas di tengah gelombang safir bercahaya -->
+          <circle cx="150" cy="194" r="68" fill="url(#softHalo)"/>
+          <circle cx="150" cy="134" r="14" fill="none" stroke="url(#goldGrad)" stroke-width="6"/>
+          <line x1="150" y1="148" x2="150" y2="274" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round"/>
+          <line x1="116" y1="172" x2="184" y2="172" stroke="url(#goldGrad)" stroke-width="7" stroke-linecap="round"/>
+          <path d="M88 228 A64 64 0 0 0 212 228" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round"/>
+          <polygon points="82,218 98,236 74,242" fill="#FBECC8"/>
+          <polygon points="218,218 202,236 226,242" fill="#FBECC8"/>
+          <path d="M24 294 Q88 274 150 294 T276 294" fill="none" stroke="#BCE0FF" stroke-width="2.4" opacity="0.72"/>
+        `
+      };
+
+      function buildCardArtworkInner(card, uid = 'live') {
+        const p = PALETTES[card.palette] || PALETTES.emerald;
+        const motif = MOTIF_ART[card.symbol] || MOTIF_ART.star;
+        return `
+            <defs>
+              <linearGradient id="sky_${uid}" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="${p.skyTop}"/>
+                <stop offset="56%" stop-color="${p.skyMid}"/>
+                <stop offset="100%" stop-color="${p.skyGlow}" stop-opacity="0.88"/>
+              </linearGradient>
+              <radialGradient id="softHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFF5D4" stop-opacity="0.62"/>
+                <stop offset="48%" stop-color="#EAD094" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#EAD094" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FFF0C4"/>
+                <stop offset="50%" stop-color="#D6B067"/>
+                <stop offset="100%" stop-color="#9A7232"/>
+              </linearGradient>
+              <radialGradient id="goldOrb" cx="45%" cy="40%" r="55%">
+                <stop offset="0%" stop-color="#FFF9DF"/>
+                <stop offset="55%" stop-color="#F2C879"/>
+                <stop offset="100%" stop-color="#B97D38"/>
+              </radialGradient>
+              <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#CBE8A8"/>
+                <stop offset="100%" stop-color="#4A8A62"/>
+              </linearGradient>
+              <radialGradient id="waterOrb" cx="38%" cy="34%" r="65%">
+                <stop offset="0%" stop-color="#F2FCFA"/>
+                <stop offset="45%" stop-color="#8BD3CE"/>
+                <stop offset="100%" stop-color="#2E747B"/>
+              </radialGradient>
+              <radialGradient id="rubyGrad" cx="38%" cy="32%" r="68%">
+                <stop offset="0%" stop-color="#E87478"/>
+                <stop offset="55%" stop-color="#9C2A31"/>
+                <stop offset="100%" stop-color="#541218"/>
+              </radialGradient>
+              <linearGradient id="beamCone" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFF5D4" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#FFF5D4" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Langit berlapis & pancaran cahaya -->
+            <rect width="300" height="420" fill="url(#sky_${uid})"/>
+            <g stroke="#FFF1C9" stroke-opacity="0.16" stroke-width="1.3">
+              <line x1="150" y1="190" x2="-20" y2="-20"/><line x1="150" y1="190" x2="60" y2="-30"/>
+              <line x1="150" y1="190" x2="150" y2="-30"/><line x1="150" y1="190" x2="240" y2="-30"/>
+              <line x1="150" y1="190" x2="320" y2="-20"/><line x1="150" y1="190" x2="-20" y2="140"/>
+              <line x1="150" y1="190" x2="320" y2="140"/>
+            </g>
+
+            <!-- Awan lembut & lengkung katedral transparan -->
+            <path d="M24 420 L24 148 A126 126 0 0 1 276 148 L276 420" fill="none" stroke="#F4E2B0" stroke-width="1.2" stroke-opacity="0.28"/>
+            <path d="M-10 154 Q52 132 104 152 T218 148 T310 156 L310 198 L-10 198 Z" fill="${p.accent}" opacity="0.09"/>
+
+            <!-- Bintang-bintang malam suci -->
+            <g fill="#FFF4D4">
+              <circle cx="46" cy="76" r="1.8" opacity="0.82"/><circle cx="254" cy="72" r="2" opacity="0.85"/>
+              <circle cx="94" cy="54" r="1.2" opacity="0.65"/><circle cx="208" cy="52" r="1.4" opacity="0.72"/>
+              <circle cx="38" cy="186" r="1.4" opacity="0.6"/><circle cx="262" cy="194" r="1.6" opacity="0.62"/>
+              <path d="M72 106 L74 114 L82 116 L74 118 L72 126 L70 118 L62 116 L70 114 Z" opacity="0.72"/>
+              <path d="M232 114 L234 120 L240 122 L234 124 L232 130 L230 124 L224 122 L230 120 Z" opacity="0.7"/>
+            </g>
+
+            <!-- Lanskap bukit berlapis di bagian bawah -->
+            <path d="M0 318 Q74 282 150 302 T300 292 L300 420 L0 420 Z" fill="${p.hillBack}" opacity="0.88"/>
+            <path d="M0 342 Q84 316 172 336 T300 324 L300 420 L0 420 Z" fill="${p.hillFront}"/>
+
+            <!-- Halo & Motif Utama Kartu -->
+            <circle cx="150" cy="198" r="118" fill="url(#softHalo)" opacity="0.72"/>
+            ${motif}
+        `;
+      }
+
+      function buildCardArtworkSvg(card, uid = 'jpg') {
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="900" height="1260">${buildCardArtworkInner(card, uid)}</svg>`;
+      }
+
+      const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+
+      // 24 Kartu Harapan (12 dipilih acak untuk dicabut) dengan ayat singkat indah + palet warna
+      const HOPE_CARDS = [
+        { category: 'Harapan & Arah', title: 'Harapan', symbol: 'sunrise', palette: 'dawn', ref: 'Yeremia 29:11', verse: '“Aku memberikan kepadamu hari depan yang penuh harapan.”', blessing: 'Hari esokmu tidak dibiarkan tanpa arah. Ada rancangan damai dan masa depan yang sedang dirangkai baik untukmu.' },
+        { category: 'Harapan & Arah', title: 'Awal Baru', symbol: 'sprout', palette: 'emerald', ref: '2 Korintus 5:17', verse: '“Yang lama sudah berlalu, sesungguhnya yang baru sudah datang.”', blessing: 'Hal-hal lama boleh perlahan dilepaskan. Di musim yang baru ini, selalu ada ruang untuk tumbuh dengan hati yang segar.' },
+        { category: 'Harapan & Arah', title: 'Tuntunan', symbol: 'compass', palette: 'sapphire', ref: 'Amsal 3:6', verse: '“Ia akan meluruskan jalanmu.”', blessing: 'Kamu tidak perlu mengetahui semua jawaban hari ini. Saat kamu melangkah dengan percaya, jalan yang lurus akan dibukakan.' },
+        { category: 'Harapan & Arah', title: 'Hikmat', symbol: 'lamp', palette: 'amber', ref: 'Yakobus 1:5', verse: '“Mintalah kepada Allah, maka hal itu akan diberikan kepadamu.”', blessing: 'Kiranya kejelasan diberikan saat kamu harus memilih. Hikmat yang lembut siap menemani setiap keputusanmu.' },
+        { category: 'Harapan & Arah', title: 'Waktu Tuhan', symbol: 'hourglass', palette: 'plum', ref: 'Pengkhotbah 3:11', verse: '“Ia membuat segala sesuatu indah pada waktunya.”', blessing: 'Penantianmu tidak pernah sia-sia. Pada saat yang tepat, setiap kepingan proses akan tampak indah dan bermakna.' },
+        { category: 'Harapan & Arah', title: 'Terang', symbol: 'star', palette: 'sapphire', ref: 'Yohanes 8:12', verse: '“Akulah terang dunia; ia akan mempunyai terang hidup.”', blessing: 'Sekalipun malam terasa gelap, terang yang sejati berjalan di depanmu untuk menuntun setiap langkahmu.' },
+
+        { category: 'Berkat & Pemeliharaan', title: 'Berkat', symbol: 'droplets', palette: 'emerald', ref: 'Bilangan 6:24', verse: '“TUHAN memberkati engkau dan melindungi engkau.”', blessing: 'Kiranya berkat dan penjagaan menyelimuti rumahmu, disertai damai dalam setiap pertemuan.' },
+        { category: 'Berkat & Pemeliharaan', title: 'Pemeliharaan', symbol: 'wheat', palette: 'amber', ref: 'Mazmur 23:1', verse: '“TUHAN adalah gembalaku, takkan kekurangan aku.”', blessing: 'Kebutuhanmu diperhatikan bahkan sebelum kamu sempat menyebutnya. Kamu begitu berharga dan dipelihara.' },
+        { category: 'Berkat & Pemeliharaan', title: 'Gembala', symbol: 'staff', palette: 'emerald', ref: 'Mazmur 23:2', verse: '“Ia membimbing aku ke air yang tenang.”', blessing: 'Di musim yang melelahkan, kiranya kamu dibimbing ke tempat yang teduh untuk menata kembali napas dan jiwamu.' },
+        { category: 'Berkat & Pemeliharaan', title: 'Usaha', symbol: 'hands', palette: 'amber', ref: 'Kolose 3:23', verse: '“Perbuatlah dengan segenap hatimu seperti untuk Tuhan.”', blessing: 'Setiap kerja jujur yang kamu jalani dengan sepenuh hati sungguh dihargai dan tidak akan berakhir sia-sia.' },
+        { category: 'Berkat & Pemeliharaan', title: 'Keluarga', symbol: 'home', palette: 'crimson', ref: 'Yosua 24:15', verse: '“Aku dan seisi rumahku, kami akan beribadah kepada TUHAN.”', blessing: 'Kiranya rumahmu senantiasa menjadi tempat yang teduh, tempat iman dijaga dan kasih dipelihara.' },
+        { category: 'Berkat & Pemeliharaan', title: 'Syukur', symbol: 'cup', palette: 'dawn', ref: '1 Tesalonika 5:18', verse: '“Mengucap syukurlah dalam segala hal.”', blessing: 'Di antara hal besar maupun kecil, kiranya hatimu peka menemukan banyak kebaikan sederhana hari ini.' },
+
+        { category: 'Damai & Pemulihan', title: 'Damai', symbol: 'olive', palette: 'sapphire', ref: 'Yohanes 14:27', verse: '“Damai sejahtera Kutinggalkan bagimu.”', blessing: 'Semoga damai yang tenang menetap jauh di dalam hatimu—bukan damai yang mudah hilang saat keadaan berubah.' },
+        { category: 'Damai & Pemulihan', title: 'Kelegaan', symbol: 'breeze', palette: 'dawn', ref: 'Matius 11:28', verse: '“Aku akan memberi kelegaan kepadamu.”', blessing: 'Beban yang berat tidak harus kamu pikul sendirian. Ada ruang untuk berhenti sejenak dan menerima kelegaan.' },
+        { category: 'Damai & Pemulihan', title: 'Pemulihan', symbol: 'moon', palette: 'plum', ref: 'Mazmur 147:3', verse: '“Ia menyembuhkan orang-orang yang patah hati.”', blessing: 'Bagian hati yang pernah terluka tidak diabaikan. Perlahan tetapi pasti, setiap retakan sedang dibalut dan dipulihkan.' },
+        { category: 'Damai & Pemulihan', title: 'Penghiburan', symbol: 'candle', palette: 'plum', ref: '2 Korintus 1:4', verse: '“Yang menghibur kami dalam segala penderitaan kami.”', blessing: 'Di hari-hari yang terasa sepi, kiranya penghiburan yang hangat memelukmu dan menguatkan hatimu.' },
+        { category: 'Damai & Pemulihan', title: 'Kesetiaan', symbol: 'ring', palette: 'crimson', ref: 'Ratapan 3:23', verse: '“Selalu baru tiap pagi; besar kesetiaan-Mu!”', blessing: 'Kasih setia tidak pernah kehabisan waktu. Setiap pagi yang baru datang bersama rahmat yang baru pula.' },
+        { category: 'Damai & Pemulihan', title: 'Perlindungan', symbol: 'shield', palette: 'sapphire', ref: 'Mazmur 91:2', verse: '“Tempat perlindunganku dan kubu pertahananku.”', blessing: 'Di mana pun kakimu melangkah, kiranya kamu selalu berada dalam naungan yang aman dan teduh.' },
+
+        { category: 'Kekuatan & Kasih', title: 'Kekuatan', symbol: 'mountain', palette: 'emerald', ref: 'Yesaya 40:31', verse: '“Orang yang menanti-nantikan TUHAN mendapat kekuatan baru.”', blessing: 'Tenaga yang sempat surut akan diperbarui. Kamu akan sanggup terus melangkah tanpa kehabisan harapan.' },
+        { category: 'Kekuatan & Kasih', title: 'Keberanian', symbol: 'flame', palette: 'crimson', ref: 'Yosua 1:9', verse: '“Kuatkan dan teguhkanlah hatimu.”', blessing: 'Tantangan di depan tidak lebih besar dari penyertaan yang berjalan bersama setiap langkahmu.' },
+        { category: 'Kekuatan & Kasih', title: 'Penyertaan', symbol: 'footsteps', palette: 'amber', ref: 'Matius 28:20', verse: '“Aku menyertai kamu senantiasa.”', blessing: 'Baik di masa lapang maupun di jalan terjal, kamu tidak pernah berjalan seorang diri. Penyertaan itu nyata.' },
+        { category: 'Kekuatan & Kasih', title: 'Sukacita', symbol: 'crown', palette: 'dawn', ref: 'Filipi 4:4', verse: '“Bersukacitalah senantiasa dalam Tuhan.”', blessing: 'Kiranya sukacita yang murni menyalakan senyummu—bukan karena segalanya sempurna, melainkan karena kasih-Nya dekat.' },
+        { category: 'Kekuatan & Kasih', title: 'Kasih', symbol: 'heart', palette: 'crimson', ref: '1 Korintus 13:13', verse: '“Yang paling besar di antaranya ialah kasih.”', blessing: 'Dari segala hal yang kita kejar, kasih selalu menjadi yang terbesar. Kiranya hidupmu memancarkan kasih yang tulus.' },
+        { category: 'Kekuatan & Kasih', title: 'Pengharapan', symbol: 'anchor', palette: 'sapphire', ref: 'Roma 15:13', verse: '“Allah, sumber pengharapan, memenuhi kamu dengan sukacita.”', blessing: 'Kiranya pengharapan yang teguh menjadi sauh bagi hatimu, mengisimu dengan sukacita dan damai yang melimpah.' }
+      ];
+
+      const DEFAULT_WA_TEMPLATE =
+`Halo {nama},
+
+Selamat Natal 2026! Saya menyiapkan sebuah kartu Natal pribadi untukmu:
+{link}
+
+Silakan ketuk tautannya untuk membuka sampul kartu, membaca pesan singkat, dan mencabut satu Kartu Harapan. Semoga damai dan sukacita Natal menyertaimu.
+
+Salam hangat,
+{pengirim}`;
+
+      /* =================================================================
+         UTILITAS & ROUTING
+         ================================================================= */
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function escapeHtml(str) {
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function safeDecode(raw) {
+        try { return decodeURIComponent(String(raw).replace(/\+/g, ' ')); }
+        catch (_) { return String(raw); }
+      }
+
+      function parseHashState() {
+        const hash = window.location.hash.replace(/^#/, '').trim();
+        if (!hash) return { mode: 'private' };
+        if (hash.toLowerCase() === 'pembuat') return { mode: 'owner' };
+        const params = {};
+        hash.split('&').forEach((pair) => {
+          if (!pair) return;
+          const idx = pair.indexOf('=');
+          if (idx === -1) params[safeDecode(pair).toLowerCase()] = '';
+          else params[safeDecode(pair.slice(0, idx)).toLowerCase()] = safeDecode(pair.slice(idx + 1));
+        });
+        if (params.pembuat !== undefined) return { mode: 'owner' };
+        if (params.to && params.to.trim()) {
+          const rawTema = (params.tema || 'teman').trim().toLowerCase();
+          const tema = Object.prototype.hasOwnProperty.call(THEMES, rawTema) ? rawTema : 'teman';
+          return { mode: 'recipient', data: { to: params.to.trim(), from: (params.from || 'Elia').trim(), tema } };
+        }
+        return { mode: 'private' };
+      }
+
+      function isOwnerUnlocked() {
+        try { return sessionStorage.getItem(OWNER_SESSION_KEY) === '1'; } catch (_) { return false; }
+      }
+
+      function setOwnerUnlocked(val) {
+        try { if (val) sessionStorage.setItem(OWNER_SESSION_KEY, '1'); else sessionStorage.removeItem(OWNER_SESSION_KEY); } catch (_) {}
+      }
+
+      function getBaseUrl() { return window.location.href.split('#')[0].split('?')[0]; }
+      function buildCardUrl(to, from, tema) { return `${getBaseUrl()}#to=${encodeURIComponent(to)}&from=${encodeURIComponent(from)}&tema=${encodeURIComponent(tema)}`; }
+
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = $('#toast');
+        el.textContent = msg;
+        el.classList.add('is-show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('is-show'), 2200);
+      }
+
+      async function copyText(text) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+        } catch (_) {}
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+          document.body.appendChild(ta); ta.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        } catch (_) { return false; }
+      }
+
+      /* =================================================================
+         SALJU TIPIS
+         ================================================================= */
+      function initSnow() {
+        const canvas = $('#snow-canvas');
+        if (!canvas || prefersReducedMotion) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        let width = 0, height = 0, particles = [], rafId = null;
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth; height = window.innerHeight;
+          canvas.width = Math.floor(width * dpr); canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        function createParticles() {
+          const count = width < 480 ? 22 : 34;
+          particles = Array.from({ length: count }, () => ({
+            x: Math.random() * width, y: Math.random() * height, r: Math.random() * 1.9 + 0.7,
+            speedY: Math.random() * 0.45 + 0.22, swayAmp: Math.random() * 0.55 + 0.15,
+            swayPhase: Math.random() * Math.PI * 2, swaySpeed: Math.random() * 0.012 + 0.005,
+            alpha: Math.random() * 0.42 + 0.16, warm: Math.random() > 0.72
+          }));
+        }
+        function draw() {
+          ctx.clearRect(0, 0, width, height);
+          for (const p of particles) {
+            p.swayPhase += p.swaySpeed; p.y += p.speedY; p.x += Math.sin(p.swayPhase) * p.swayAmp;
+            if (p.y > height + 8) { p.y = -8; p.x = Math.random() * width; }
+            if (p.x > width + 8) p.x = -8;
+            if (p.x < -8) p.x = width + 8;
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = p.warm ? `rgba(228, 202, 148, ${p.alpha})` : `rgba(246, 239, 224, ${p.alpha})`;
+            ctx.fill();
+          }
+          rafId = requestAnimationFrame(draw);
+        }
+        resize(); createParticles(); draw();
+        window.addEventListener('resize', () => { resize(); createParticles(); });
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) { cancelAnimationFrame(rafId); rafId = null; }
+          else if (!rafId) { rafId = requestAnimationFrame(draw); }
+        });
+      }
+
+      /* =================================================================
+         STATE PENERIMA (4 LAYAR: Sampul -> Pesan -> 12 Kartu -> Balas WA)
+         ================================================================= */
+      const recipientState = {
+        data: { to: 'Sahabat', from: 'Elia', tema: 'teman' },
+        step: 0,
+        cardOpened: false,
+        hopePhase: 'deck',
+        dealtCards: [],
+        pickedRoman: 'I',
+        selectedCard: HOPE_CARDS[0],
+        isPicking: false
+      };
+
+      const screenIds = ['screen-cover', 'screen-letter', 'screen-hope', 'screen-reply'];
+
+      function goToStep(stepIndex) {
+        const clamped = Math.max(0, Math.min(screenIds.length - 1, stepIndex));
+        recipientState.step = clamped;
+
+        screenIds.forEach((id, idx) => $('#' + id).classList.toggle('is-active', idx === clamped));
+        $$('#step-dots .step-dot').forEach((dot, idx) => {
+          dot.classList.toggle('is-active', idx === clamped);
+          dot.classList.toggle('is-done', idx < clamped);
+        });
+
+        $('#btn-back').classList.toggle('is-hidden', clamped === 0);
+
+        if (clamped === 0) {
+          recipientState.cardOpened = false;
+          $('#card-book').classList.remove('is-open');
+          $('#btn-open-card').classList.remove('hidden');
+          $('#btn-enter-message').classList.add('hidden');
+          $('#cover-caption').classList.remove('hidden');
+        }
+        if (clamped === 2 && recipientState.hopePhase === 'deck') {
+          dealTwelveCards();
+        }
+        if (clamped === 3) {
+          populateReplyScreen();
+        }
+        window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+      }
+
+      function hydrateRecipientView(data) {
+        recipientState.data = data;
+        recipientState.step = 0;
+        recipientState.cardOpened = false;
+        recipientState.hopePhase = 'deck';
+        recipientState.isPicking = false;
+
+        const theme = THEMES[data.tema] || THEMES.teman;
+        document.title = `Selamat Natal, ${data.to}`;
+
+        $('#cover-salutation').textContent = theme.coverSalutation;
+        $('#cover-recipient').textContent = data.to;
+        $('#cover-sender').textContent = data.from;
+        const recEl = $('#cover-recipient');
+        if (data.to.length > 26) recEl.style.fontSize = 'clamp(1.42rem, 5.6vw, 1.85rem)';
+        else if (data.to.length > 16) recEl.style.fontSize = 'clamp(1.62rem, 6.4vw, 2.08rem)';
+        else recEl.style.fontSize = '';
+
+        $('#letter-theme-pill').textContent = theme.label;
+        $('#letter-title').textContent = theme.title;
+        $('#letter-quote-text').textContent = theme.quoteText;
+        $('#letter-quote-author').textContent = theme.quoteAuthor;
+        $('#letter-greeting').textContent = theme.greeting(data.to);
+        $('#letter-body').innerHTML = theme.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
+        $('#letter-signoff').textContent = theme.signoff;
+        $('#letter-sender').textContent = data.from;
+
+        recipientState.dealtCards = shuffleArray(HOPE_CARDS).slice(0, 12);
+        recipientState.selectedCard = recipientState.dealtCards[0];
+        goToStep(0);
+      }
+
+      /* =================================================================
+         SAMPUL 3D — Buka -> Tahan "Selamat Natal" sampai DIKLIK
+         ================================================================= */
+      function initCoverTilt() {
+        const tiltEl = $('#card-tilt');
+        const sheenEl = $('#foil-sheen');
+        if (!tiltEl || prefersReducedMotion) return;
+        let targetX = 0, targetY = 0, currentX = 0, currentY = 0, animating = false;
+        let pointerStart = null, didDragTilt = false;
+
+        function animateTilt() {
+          currentX += (targetX - currentX) * 0.14;
+          currentY += (targetY - currentY) * 0.14;
+          tiltEl.style.transform = `rotateX(${currentX.toFixed(2)}deg) rotateY(${currentY.toFixed(2)}deg)`;
+          if (Math.abs(targetX - currentX) > 0.05 || Math.abs(targetY - currentY) > 0.05) requestAnimationFrame(animateTilt);
+          else { animating = false; if (targetX === 0 && targetY === 0) tiltEl.style.transform = ''; }
+        }
+        function setTarget(cx, cy) {
+          if (recipientState.cardOpened) return;
+          const rect = tiltEl.getBoundingClientRect();
+          const px = Math.max(0, Math.min(1, (cx - rect.left) / rect.width));
+          const py = Math.max(0, Math.min(1, (cy - rect.top) / rect.height));
+          targetY = (px - 0.5) * 16; targetX = (0.5 - py) * 14;
+          sheenEl.style.setProperty('--sheen-x', `${(px * 100).toFixed(1)}%`);
+          sheenEl.style.setProperty('--sheen-y', `${(py * 100).toFixed(1)}%`);
+          if (!animating) { animating = true; requestAnimationFrame(animateTilt); }
+        }
+        function resetTilt() {
+          targetX = 0; targetY = 0;
+          sheenEl.style.setProperty('--sheen-x', '50%'); sheenEl.style.setProperty('--sheen-y', '32%');
+          if (!animating) { animating = true; requestAnimationFrame(animateTilt); }
+        }
+        tiltEl.addEventListener('pointerdown', (e) => { pointerStart = { x: e.clientX, y: e.clientY }; didDragTilt = false; });
+        tiltEl.addEventListener('pointermove', (e) => {
+          if (pointerStart && Math.hypot(e.clientX - pointerStart.x, e.clientY - pointerStart.y) > 12) didDragTilt = true;
+          setTarget(e.clientX, e.clientY);
+        });
+        ['pointerleave', 'pointerup', 'pointercancel'].forEach((evt) => tiltEl.addEventListener(evt, () => { pointerStart = null; resetTilt(); }));
+        tiltEl.addEventListener('touchmove', (e) => {
+          if (e.touches && e.touches[0]) {
+            const t = e.touches[0];
+            if (pointerStart && Math.hypot(t.clientX - pointerStart.x, t.clientY - pointerStart.y) > 12) didDragTilt = true;
+            setTarget(t.clientX, t.clientY);
+          }
+        }, { passive: true });
+        tiltEl.addEventListener('touchend', () => { pointerStart = null; resetTilt(); }, { passive: true });
+        tiltEl._consumeDrag = () => { if (didDragTilt) { didDragTilt = false; return true; } return false; };
+      }
+
+      function triggerOpenCard() {
+        if (recipientState.cardOpened) return;
+        recipientState.cardOpened = true;
+        $('#card-tilt').style.transform = '';
+        $('#card-book').classList.add('is-open');
+        $('#btn-open-card').classList.add('hidden');
+        $('#cover-caption').classList.add('hidden');
+        $('#btn-enter-message').classList.remove('hidden');
+      }
+
+      /* =================================================================
+         12 KARTU HARAPAN (Cabut -> Reveal Bingkai Emas -> Lihat Arti -> Download JPG)
+         ================================================================= */
+      function dealTwelveCards() {
+        recipientState.hopePhase = 'deck';
+        recipientState.isPicking = false;
+        recipientState.dealtCards = shuffleArray(HOPE_CARDS).slice(0, 12);
+
+        $('#hope-eyebrow').textContent = 'Kartu Harapan';
+        $('#hope-heading').textContent = 'Cabut Kartu Harapan Anda';
+        $('#hope-sub').textContent = 'Dua belas kartu penguatan disiapkan khusus untukmu. Pilih satu kartu yang memanggil hatimu.';
+
+        $('#reveal-stage').classList.add('hidden');
+        $('#reveal-stage').classList.remove('is-flipped');
+        $('#meaning-panel').classList.add('hidden');
+        $('#btn-see-meaning').classList.add('hidden');
+        $('#btn-download-jpg').classList.add('hidden');
+        $('#btn-to-reply').classList.add('hidden');
+        $('#btn-redeal-cards').classList.add('hidden');
+        $('#hope-reassurance').classList.remove('hidden');
+
+        const grid = $('#royal-deck-grid');
+        grid.classList.remove('hidden', 'is-settled', 'is-fading');
+        grid.innerHTML = '';
+
+        recipientState.dealtCards.forEach((card, idx) => {
+          const roman = ROMAN[idx] || String(idx + 1);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'royal-mini-card';
+          btn.style.setProperty('--deal-delay', `${idx * 40}ms`);
+          btn.setAttribute('aria-label', `Cabut Kartu Harapan ${roman}`);
+          btn.innerHTML = `
+            <span class="royal-back-art">
+              <span class="royal-back-frame">
+                <span class="royal-back-tab">${roman}</span>
+                <svg class="royal-back-star" viewBox="0 0 48 48" fill="currentColor">
+                  <path d="M24 2 L26.6 19.6 L44 24 L26.6 28.4 L24 46 L21.4 28.4 L4 24 L21.4 19.6 Z"/>
+                </svg>
+                <svg class="royal-back-sun" viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M6 19a14 14 0 0 1 28 0M20 2v4M11 5l3 3M29 5l-3 3"/>
+                </svg>
+              </span>
+            </span>
+          `;
+          btn.addEventListener('click', () => pickRoyalCard(idx, btn));
+          grid.appendChild(btn);
+        });
+
+        void grid.offsetWidth;
+        grid.classList.add('is-dealt');
+        setTimeout(() => {
+          if (recipientState.hopePhase === 'deck') {
+            grid.classList.remove('is-dealt');
+            grid.classList.add('is-settled');
+          }
+        }, prefersReducedMotion ? 50 : 1060);
+      }
+
+      function pickRoyalCard(idx, clickedBtn) {
+        if (recipientState.hopePhase !== 'deck' || recipientState.isPicking) return;
+        const chosen = recipientState.dealtCards[idx];
+        if (!chosen) return;
+
+        recipientState.isPicking = true;
+        recipientState.selectedCard = chosen;
+        recipientState.pickedRoman = ROMAN[idx] || 'I';
+        const palette = PALETTES[chosen.palette] || PALETTES.emerald;
+
+        $('#flip-back-roman').textContent = recipientState.pickedRoman;
+        $('#arcana-outer').style.setProperty('--art-bg', palette.bg);
+        $('#arcana-roman-plate').textContent = recipientState.pickedRoman;
+        $('#arcana-artwork-svg').innerHTML = buildCardArtworkInner(chosen, 'live');
+        $('#arcana-title').textContent = chosen.title;
+        $('#arcana-verse-mini').textContent = chosen.verse;
+        $('#arcana-ref-mini').textContent = chosen.ref;
+
+        $('#meaning-title').textContent = chosen.title;
+        $('#meaning-text').textContent = chosen.blessing;
+        $('#meaning-verse-quote').textContent = chosen.verse;
+        $('#meaning-ref').textContent = chosen.ref;
+
+        const grid = $('#royal-deck-grid');
+        grid.classList.add('is-fading');
+        clickedBtn.classList.add('is-picked');
+
+        setTimeout(() => {
+          grid.classList.add('hidden');
+          grid.classList.remove('is-fading');
+          $('#hope-reassurance').classList.add('hidden');
+
+          const reveal = $('#reveal-stage');
+          reveal.classList.remove('hidden', 'is-flipped');
+          void reveal.offsetWidth;
+
+          recipientState.hopePhase = 'card';
+          $('#hope-eyebrow').textContent = `Kartu ${recipientState.pickedRoman}`;
+          $('#hope-heading').textContent = chosen.title;
+          $('#hope-sub').textContent = 'Ketuk tombol di bawah untuk melihat arti atau menyimpan kartu sebagai JPG.';
+
+          setTimeout(() => reveal.classList.add('is-flipped'), prefersReducedMotion ? 20 : 340);
+          setTimeout(() => {
+            $('#btn-see-meaning').classList.remove('hidden');
+            $('#btn-download-jpg').classList.remove('hidden');
+            $('#btn-redeal-cards').classList.remove('hidden');
+          }, prefersReducedMotion ? 40 : 1020);
+        }, prefersReducedMotion ? 60 : 380);
+      }
+
+      function showCardMeaning() {
+        recipientState.hopePhase = 'meaning';
+        $('#hope-eyebrow').textContent = `Arti Kartu ${recipientState.pickedRoman}`;
+        $('#hope-sub').textContent = 'Kiranya pesan ini menjadi penguatan untuk langkahmu ke depan.';
+        $('#btn-see-meaning').classList.add('hidden');
+        $('#meaning-panel').classList.remove('hidden');
+        $('#btn-to-reply').classList.remove('hidden');
+        setTimeout(() => $('#meaning-panel').scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'nearest' }), 80);
+      }
+
+      /* =================================================================
+         GENERATOR GAMBAR JPG KARTU (Canvas 1080 × 1620 px, Resolusi Tinggi)
+         ================================================================= */
+      function wrapCanvasText(ctx, text, maxWidth) {
+        const words = String(text).split(/\s+/);
+        const lines = [];
+        let current = '';
+        for (const w of words) {
+          const test = current ? current + ' ' + w : w;
+          if (ctx.measureText(test).width > maxWidth && current) {
+            lines.push(current);
+            current = w;
+          } else {
+            current = test;
+          }
+        }
+        if (current) lines.push(current);
+        return lines;
+      }
+
+      function drawCornerFlourishCanvas(ctx, x, y, sx, sy) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.scale(sx, sy);
+        ctx.strokeStyle = '#F4E6C1';
+        ctx.lineWidth = 4.2;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(0, 130);
+        ctx.bezierCurveTo(0, 62, 10, 18, 56, 12);
+        ctx.bezierCurveTo(76, 10, 88, 24, 78, 38);
+        ctx.bezierCurveTo(68, 52, 48, 46, 50, 30);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(0, 62);
+        ctx.bezierCurveTo(22, 62, 34, 48, 34, 26);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(52, 0);
+        ctx.bezierCurveTo(58, 16, 70, 22, 86, 18);
+        ctx.stroke();
+
+        ctx.fillStyle = '#F4E6C1';
+        ctx.beginPath();
+        ctx.arc(28, 28, 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawSunCornerCanvas(ctx, x, y, flipX) {
+        ctx.save();
+        ctx.translate(x, y);
+        if (flipX) ctx.scale(-1, 1);
+        ctx.strokeStyle = '#F6E8C2';
+        ctx.lineWidth = 4;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.arc(46, 0, 38, Math.PI, 0, false);
+        ctx.stroke();
+        const rays = [
+          [46, -42, 46, -58], [18, -32, 6, -46], [74, -32, 86, -46],
+          [4, -12, -12, -16], [88, -12, 104, -16]
+        ];
+        for (const [x1, y1, x2, y2] of rays) {
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function drawRoundedRectPath(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      async function downloadCurrentCardJpg() {
+        const card = recipientState.selectedCard;
+        if (!card) return;
+        const btn = $('#btn-download-jpg');
+        const originalHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.textContent = 'Menyiapkan JPG...';
+
+        try {
+          if (document.fonts && document.fonts.ready) await document.fonts.ready;
+
+          const W = 1080, H = 1860;
+          const canvas = document.createElement('canvas');
+          canvas.width = W; canvas.height = H;
+          const ctx = canvas.getContext('2d');
+
+          // 1. Bingkai luar parchment emas antik
+          ctx.fillStyle = '#EFE1B8';
+          ctx.fillRect(0, 0, W, H);
+          ctx.strokeStyle = '#C9AD70';
+          ctx.lineWidth = 10;
+          ctx.strokeRect(5, 5, W - 10, H - 10);
+
+          // 2. Bingkai hitam pekat
+          const ix = 34, iy = 34, iw = W - 68, ih = H - 68;
+          ctx.fillStyle = '#1C1A16';
+          ctx.fillRect(ix - 10, iy - 10, iw + 20, ih + 20);
+
+          // 3. Ilustrasi lukisan suci penuh (render SVG artwork resolusi tinggi ke Canvas)
+          ctx.save();
+          ctx.beginPath();
+          ctx.rect(ix, iy, iw, ih);
+          ctx.clip();
+
+          const bandH = 318, bandY = iy + ih - bandH;
+          const artH = bandY - iy;
+          const artSvg = buildCardArtworkSvg(card, 'jpg');
+          const artUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(artSvg);
+          await new Promise((resolve) => {
+            const img = new Image();
+            img.onload = () => {
+              // Skala proporsional cover di area ilustrasi atas pita bawah
+              const scale = Math.max(iw / 300, artH / 420);
+              const dw = 300 * scale;
+              const dh = 420 * scale;
+              const dx = ix + (iw - dw) / 2;
+              const dy = iy + (artH - dh) / 2;
+              ctx.drawImage(img, dx, dy, dw, dh);
+              resolve();
+            };
+            img.onerror = resolve;
+            img.src = artUrl;
+          });
+
+          // 4. Garis bingkai emas dalam
+          ctx.strokeStyle = '#EBD8A7';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(ix + 16, iy + 16, iw - 32, ih - 32);
+
+          // Ornamen sulur sudut atas
+          drawCornerFlourishCanvas(ctx, ix + 18, iy + 18, 1.35, 1.35);
+          drawCornerFlourishCanvas(ctx, ix + iw - 18, iy + 18, -1.35, 1.35);
+
+          // 5. Plakat Nomor Romawi di tengah atas
+          const plateW = 196, plateH = 74, plateX = (W - plateW) / 2, plateY = iy - 2;
+          const pGrad = ctx.createLinearGradient(0, plateY, 0, plateY + plateH);
+          pGrad.addColorStop(0, '#F8ECCB'); pGrad.addColorStop(1, '#E7D09B');
+          ctx.fillStyle = pGrad;
+          drawRoundedRectPath(ctx, plateX, plateY, plateW, plateH, 16);
+          ctx.fill();
+          ctx.strokeStyle = '#1C1A16'; ctx.lineWidth = 6; ctx.stroke();
+
+          ctx.fillStyle = '#1F1B14';
+          ctx.font = '700 40px "Cinzel", Georgia, serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(recipientState.pickedRoman, W / 2, plateY + plateH / 2 + 2);
+
+          // 6. Pita bawah parchment + Sunburst kiri & kanan
+          const bGrad = ctx.createLinearGradient(0, bandY, 0, bandY + bandH);
+          bGrad.addColorStop(0, '#F8ECCB'); bGrad.addColorStop(1, '#E8D2A0');
+          ctx.fillStyle = bGrad;
+          ctx.fillRect(ix, bandY, iw, bandH);
+          ctx.fillStyle = '#1C1A16';
+          ctx.fillRect(ix, bandY, iw, 7);
+
+          drawSunCornerCanvas(ctx, ix + 44, bandY, false);
+          drawSunCornerCanvas(ctx, ix + iw - 44, bandY, true);
+
+          // Judul kartu besar
+          ctx.fillStyle = '#1C1914';
+          ctx.font = '700 68px "Cinzel", Georgia, serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(card.title.toUpperCase(), W / 2, bandY + 84);
+
+          // Garis & titik ornamen merah beri
+          ctx.strokeStyle = 'rgba(143, 111, 55, 0.55)';
+          ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.moveTo(W / 2 - 140, bandY + 132); ctx.lineTo(W / 2 + 140, bandY + 132); ctx.stroke();
+          ctx.fillStyle = '#7D2E33';
+          ctx.beginPath(); ctx.arc(W / 2, bandY + 132, 6, 0, Math.PI * 2); ctx.fill();
+
+          // Ayat Alkitab singkat (kecil & rapi)
+          ctx.fillStyle = '#332C20';
+          ctx.font = 'italic 33px "Cormorant Garamond", Georgia, serif';
+          const verseLines = wrapCanvasText(ctx, card.verse, iw - 120);
+          let vy = bandY + 178;
+          for (const line of verseLines.slice(0, 2)) {
+            ctx.fillText(line, W / 2, vy);
+            vy += 42;
+          }
+
+          // Rujukan ayat & tanda kecil Natal 2026
+          ctx.fillStyle = '#7D2E33';
+          ctx.font = '700 22px "Nunito Sans", sans-serif';
+          ctx.fillText(`${card.ref.toUpperCase()}  ·  NATAL 2026`, W / 2, bandY + bandH - 36);
+
+          ctx.restore();
+
+          // Export sebagai JPG berkualitas tinggi
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.94);
+          const slug = card.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          const a = document.createElement('a');
+          a.href = dataUrl;
+          a.download = `kartu-harapan-${slug}.jpg`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast(`Kartu ${card.title} disimpan (JPG)`);
+        } catch (err) {
+          console.error(err);
+          showToast('Gagal menyimpan JPG');
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = originalHtml;
+        }
+      }
+
+      /* =================================================================
+         LAYAR 4: BALAS VIA WHATSAPP
+         ================================================================= */
+      function populateReplyScreen() {
+        const { from } = recipientState.data;
+        const card = recipientState.selectedCard || HOPE_CARDS[0];
+        $('#summary-card-title').textContent = card.title;
+        $('#summary-card-ref').textContent = card.ref;
+        $('#reply-message').value = [
+          `Selamat Natal juga, ${from}!`,
+          'Terima kasih banyak sudah mengirimkan kartu Natal yang indah dan menguatkan ini.',
+          '',
+          `Kartu Harapan yang saya cabut: ${card.title} (${card.ref})`,
+          card.verse,
+          '',
+          'Semoga kita semakin mendekat kepada Tuhan dan semakin berdampak di tahun yang baru!'
+        ].join('\n');
+        updateWaReplyHref();
+      }
+
+      function updateWaReplyHref() {
+        $('#btn-wa-reply').href = `https://wa.me/?text=${encodeURIComponent($('#reply-message').value.trim())}`;
+      }
+
+      /* =================================================================
+         MODE PEMILIK: GENERATOR MASSAL
+         ================================================================= */
+      let genState = { sender: '', tema: 'teman', namesRaw: '', waTemplate: DEFAULT_WA_TEMPLATE, entries: [] };
+
+      function loadGenState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            genState.sender = String(parsed.sender || '');
+            const st = String(parsed.tema || 'teman').toLowerCase();
+            genState.tema = Object.prototype.hasOwnProperty.call(THEMES, st) ? st : (st === 'jemaat' ? 'dewasa' : 'teman');
+            genState.namesRaw = String(parsed.namesRaw || '');
+            genState.waTemplate = String(parsed.waTemplate || DEFAULT_WA_TEMPLATE);
+            genState.entries = Array.isArray(parsed.entries) ? parsed.entries : [];
+          }
+        } catch (_) {}
+      }
+
+      function saveGenState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(genState)); } catch (_) {} }
+      function parseNamesList(raw) { return raw.split(/\r?\n/).map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean); }
+      function updateNameCountBadge() { $('#name-count-badge').textContent = `${parseNamesList($('#input-names').value).length} nama`; }
+      function syncThemeRadioStyles() { $$('#theme-grid .theme-option').forEach((l) => l.classList.toggle('is-selected', l.querySelector('input').checked)); }
+      function buildWaMessage(entry) { return (genState.waTemplate || DEFAULT_WA_TEMPLATE).trim().replace(/\{nama\}/g, entry.name).replace(/\{pengirim\}/g, entry.from).replace(/\{link\}/g, entry.url); }
+
+      function renderGeneratedList() {
+        const section = $('#generated-results'), listEl = $('#recipient-list'), entries = genState.entries;
+        if (!entries.length) { section.classList.add('hidden'); listEl.innerHTML = ''; return; }
+        section.classList.remove('hidden');
+        const sentCount = entries.filter((e) => e.sent).length;
+        $('#results-count').textContent = `${entries.length} Kartu Siap`;
+        $('#results-sent-pill').textContent = `${sentCount} / ${entries.length} dibuka di WA`;
+        $('#results-progress-fill').style.width = `${Math.round((sentCount / entries.length) * 100)}%`;
+
+        listEl.innerHTML = entries.map((entry, idx) => {
+          const num = String(idx + 1).padStart(2, '0');
+          const url = buildCardUrl(entry.name, entry.from, entry.tema);
+          entry.url = url;
+          const waHref = `https://wa.me/?text=${encodeURIComponent(buildWaMessage(entry))}`;
+          const sentBadge = entry.sent ? `<span class="sent-badge">✓ Terkirim</span>` : '';
+          return `
+            <div class="recipient-item ${entry.sent ? 'is-sent' : ''}" data-idx="${idx}">
+              <div class="recipient-top">
+                <div class="recipient-name-wrap"><span class="recipient-num">${num}</span><span class="recipient-name">${escapeHtml(entry.name)}</span></div>
+                ${sentBadge}
+              </div>
+              <div class="recipient-url" title="${escapeHtml(url)}">${escapeHtml('#' + (url.split('#')[1] || ''))}</div>
+              <div class="recipient-actions">
+                <a class="item-btn-wa" href="${escapeHtml(waHref)}" target="_blank" rel="noopener noreferrer" data-action="wa" data-idx="${idx}">${entry.sent ? 'Kirim Lagi' : 'Kirim WA'}</a>
+                <button type="button" class="item-btn-sec" data-action="copy" data-idx="${idx}">Salin</button>
+                <a class="item-btn-sec" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Lihat</a>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function initGeneratorView() {
+        loadGenState();
+        $('#input-sender').value = genState.sender;
+        $('#input-names').value = genState.namesRaw;
+        $('#input-wa-template').value = genState.waTemplate || DEFAULT_WA_TEMPLATE;
+        const radio = document.querySelector(`input[name="tema"][value="${genState.tema}"]`);
+        if (radio) radio.checked = true;
+        syncThemeRadioStyles(); updateNameCountBadge(); renderGeneratedList();
+        if (window.location.protocol === 'file:') $('#local-file-tip').classList.remove('hidden');
+      }
+
+      function route() {
+        const res = parseHashState(), shell = $('#app-shell');
+        $('#private-view').classList.add('hidden');
+        $('#recipient-view').classList.add('hidden');
+        $('#owner-gate-view').classList.add('hidden');
+        $('#generator-view').classList.add('hidden');
+        shell.classList.remove('generator-active');
+
+        if (res.mode === 'recipient') {
+          $('#recipient-view').classList.remove('hidden');
+          hydrateRecipientView(res.data);
+        } else if (res.mode === 'owner') {
+          document.title = 'Ruang Pemilik — Kartu Natal 2026';
+          if (isOwnerUnlocked()) {
+            shell.classList.add('generator-active');
+            $('#generator-view').classList.remove('hidden');
+            renderGeneratedList();
+          } else {
+            $('#owner-gate-view').classList.remove('hidden');
+            setTimeout(() => $('#input-owner-code').focus(), 80);
+          }
+        } else {
+          document.title = 'Selamat Natal 2026';
+          $('#private-view').classList.remove('hidden');
+        }
+      }
+
+      function bindEvents() {
+        $('#btn-back').addEventListener('click', () => {
+          if (recipientState.step === 2 && recipientState.hopePhase !== 'deck') { dealTwelveCards(); return; }
+          if (recipientState.step > 0) goToStep(recipientState.step - 1);
+        });
+
+        $('#btn-open-card').addEventListener('click', triggerOpenCard);
+        $('#card-tilt').addEventListener('click', () => {
+          const tiltEl = $('#card-tilt');
+          if (tiltEl._consumeDrag && tiltEl._consumeDrag()) return;
+          if (!recipientState.cardOpened) triggerOpenCard();
+        });
+        $('#card-tilt').addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!recipientState.cardOpened) triggerOpenCard(); else goToStep(1); }
+        });
+
+        // Klik ucapan "Selamat Natal" di dalam kartu untuk masuk ke halaman pesan
+        $('#card-inside-page').addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (recipientState.cardOpened) goToStep(1);
+        });
+        $('#card-inside-page').addEventListener('keydown', (e) => {
+          if ((e.key === 'Enter' || e.key === ' ') && recipientState.cardOpened) { e.preventDefault(); goToStep(1); }
+        });
+        $('#btn-enter-message').addEventListener('click', () => goToStep(1));
+
+        $('#btn-to-hope').addEventListener('click', () => goToStep(2));
+        $('#btn-see-meaning').addEventListener('click', showCardMeaning);
+        $('#btn-download-jpg').addEventListener('click', downloadCurrentCardJpg);
+        $('#btn-redeal-cards').addEventListener('click', () => dealTwelveCards());
+        $('#btn-to-reply').addEventListener('click', () => goToStep(3));
+
+        $('#reply-message').addEventListener('input', updateWaReplyHref);
+        $('#btn-replay-card').addEventListener('click', () => hydrateRecipientView(recipientState.data));
+
+        // Gerbang pemilik
+        $('#owner-gate-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const val = $('#input-owner-code').value.trim(), err = $('#owner-gate-error');
+          if (val === OWNER_PASSCODE) { err.classList.add('hidden'); $('#input-owner-code').value = ''; setOwnerUnlocked(true); route(); }
+          else { err.textContent = 'Kode akses tidak cocok.'; err.classList.remove('hidden'); $('#input-owner-code').focus(); }
+        });
+        $('#btn-owner-logout').addEventListener('click', () => { setOwnerUnlocked(false); showToast('Ruang pemilik dikunci'); route(); });
+
+        // Generator pemilik
+        $('#input-names').addEventListener('input', () => { genState.namesRaw = $('#input-names').value; updateNameCountBadge(); saveGenState(); });
+        $('#input-sender').addEventListener('input', () => { genState.sender = $('#input-sender').value; saveGenState(); });
+        $('#input-wa-template').addEventListener('input', () => { genState.waTemplate = $('#input-wa-template').value; saveGenState(); if (genState.entries.length) renderGeneratedList(); });
+        $$('#theme-grid input[name="tema"]').forEach((input) => input.addEventListener('change', () => { genState.tema = input.value; syncThemeRadioStyles(); saveGenState(); }));
+
+        $('#btn-fill-sample').addEventListener('click', () => {
+          if (!$('#input-sender').value.trim()) { $('#input-sender').value = 'Elia'; genState.sender = 'Elia'; }
+          $('#input-names').value = 'Budi Santoso\nKo Hendra\nCi Mei Ling';
+          genState.namesRaw = $('#input-names').value; updateNameCountBadge(); saveGenState(); showToast('Contoh nama terisi');
+        });
+        $('#btn-reset-template').addEventListener('click', () => {
+          $('#input-wa-template').value = DEFAULT_WA_TEMPLATE; genState.waTemplate = DEFAULT_WA_TEMPLATE; saveGenState();
+          if (genState.entries.length) renderGeneratedList(); showToast('Templat dikembalikan ke bawaan');
+        });
+
+        $('#generator-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const sender = $('#input-sender').value.trim(), names = parseNamesList($('#input-names').value);
+          const temaEl = document.querySelector('input[name="tema"]:checked'), tema = temaEl ? temaEl.value : 'teman', errEl = $('#gen-error');
+          if (!sender) { errEl.textContent = 'Mohon isi nama pengirim terlebih dahulu.'; errEl.classList.remove('hidden'); $('#input-sender').focus(); return; }
+          if (!names.length) { errEl.textContent = 'Mohon masukkan minimal satu nama penerima (satu nama per baris).'; errEl.classList.remove('hidden'); $('#input-names').focus(); return; }
+
+          errEl.classList.add('hidden');
+          const prevSent = new Map(genState.entries.map((item) => [`${item.name}|${item.from}|${item.tema}`, Boolean(item.sent)]));
+          genState.sender = sender; genState.tema = tema; genState.namesRaw = $('#input-names').value;
+          genState.waTemplate = $('#input-wa-template').value.trim() || DEFAULT_WA_TEMPLATE;
+          genState.entries = names.map((name, i) => ({ id: `${Date.now()}-${i}`, name, from: sender, tema, url: buildCardUrl(name, sender, tema), sent: prevSent.get(`${name}|${sender}|${tema}`) || false }));
+          saveGenState(); renderGeneratedList(); showToast(`${names.length} link kartu siap dikirim`);
+          setTimeout(() => $('#generated-results').scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' }), 80);
+        });
+
+        $('#recipient-list').addEventListener('click', async (e) => {
+          const btn = e.target.closest('[data-action]');
+          if (!btn) return;
+          const entry = genState.entries[Number(btn.dataset.idx)];
+          if (!entry) return;
+          if (btn.dataset.action === 'wa') { entry.sent = true; saveGenState(); setTimeout(() => renderGeneratedList(), 120); }
+          else if (btn.dataset.action === 'copy') {
+            const ok = await copyText(buildCardUrl(entry.name, entry.from, entry.tema));
+            if (ok) { btn.textContent = 'Tersalin'; btn.classList.add('is-copied'); showToast(`Link untuk ${entry.name} tersalin`); setTimeout(() => { btn.textContent = 'Salin'; btn.classList.remove('is-copied'); }, 1700); }
+            else showToast('Gagal menyalin link');
+          }
+        });
+
+        $('#btn-copy-all').addEventListener('click', async () => {
+          if (!genState.entries.length) return;
+          const ok = await copyText(genState.entries.map((e) => `${e.name}: ${buildCardUrl(e.name, e.from, e.tema)}`).join('\n'));
+          showToast(ok ? 'Semua link berhasil disalin' : 'Gagal menyalin semua link');
+        });
+        $('#btn-reset-sent').addEventListener('click', () => { genState.entries.forEach((e) => { e.sent = false; }); saveGenState(); renderGeneratedList(); showToast('Status pengiriman direset'); });
+        $('#btn-clear-all').addEventListener('click', () => { genState.entries = []; saveGenState(); renderGeneratedList(); showToast('Daftar link dihapus'); });
+
+        window.addEventListener('hashchange', route);
+      }
+
+      initSnow(); initCoverTilt(); initGeneratorView(); bindEvents(); route();
+    })();
+  </script>
+</body>
+</html>
